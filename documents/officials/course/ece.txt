@@ -1,0 +1,237 @@
+JNTUH B.TECH ELECTRONICS AND COMMUNICATION ENGINEERING (ECE)
+R22 COURSE STRUCTURE AND BRANCH INFORMATION
+
+UNIVERSITY: Jawaharlal Nehru Technological University Hyderabad
+PROGRAMME: Bachelor of Technology
+BRANCH: Electronics and Communication Engineering
+BRANCH ABBREVIATION: ECE
+REGULATION: R22
+EFFECTIVE ACADEMIC YEAR: 2022-23
+DURATION: 4 YEARS
+TOTAL SEMESTERS: 8
+
+ABOUT ELECTRONICS AND COMMUNICATION ENGINEERING (ECE)
+
+Electronics and Communication Engineering (ECE) is a four-year undergraduate engineering programme offered under the JNTUH R22 regulation. The programme focuses on electronic devices, electrical and electronic circuits, communication systems, signal processing, digital systems, microcontrollers, and modern communication technologies.
+
+ECE combines theoretical knowledge with practical laboratory experience. Students learn how electronic components and circuits work, how information is transmitted through communication systems, and how hardware and software are used to develop electronic applications.
+
+In the first year, students study mathematics, physics, programming, electrical engineering, electronic devices, and basic engineering subjects.
+
+In the second year, students learn core ECE subjects such as Analog Circuits, Network Analysis and Synthesis, Digital Logic Design, Signals and Systems, Electromagnetic Fields, and Analog and Digital Communications.
+
+In the third year, students study specialized topics such as Microcontrollers, Internet of Things (IoT), Control Systems, Antennas and Wave Propagation, Digital Signal Processing, and CMOS VLSI Design.
+
+In the final year, students learn advanced subjects such as Microwave and Optical Communications, along with professional electives, open electives, laboratory sessions, and project work.
+
+The programme helps students develop knowledge of electronic hardware, communication networks, embedded systems, signal processing, semiconductor devices, and modern electronic technologies.
+
+I YEAR - SEMESTER I
+
+1. MA101BS - Matrices and Calculus
+2. PH102BS - Applied Physics
+3. EC103ES - C Programming for Engineers
+4. ME104ES - Engineering Workshop
+5. EN105HS - English for Skill Enhancement
+6. EC106ES - Elements of Electronics and Communication Engineering
+7. PH107BS - Applied Physics Laboratory
+8. EC108ES - C Programming for Engineers Laboratory
+9. EN109HS - English Language and Communication Skills Laboratory
+10. MC110 - Environmental Science
+11. Induction Programme
+
+I YEAR - SEMESTER II
+
+1. MA201BS - Ordinary Differential Equations and Vector Calculus
+2. CH202BS - Engineering Chemistry
+3. ME203ES - Computer Aided Engineering Graphics
+4. EE204ES - Basic Electrical Engineering
+5. EC205ES - Electronic Devices and Circuits
+6. EC206ES - Applied Python Programming Laboratory
+7. CH207BS - Engineering Chemistry Laboratory
+8. EE208ES - Basic Electrical Engineering Laboratory
+9. EC209ES - Electronic Devices and Circuits Laboratory
+
+II YEAR - SEMESTER I
+
+1. MA301BS - Numerical Methods and Complex Variables
+2. EC302PC - Analog Circuits
+3. EC303PC - Network Analysis and Synthesis
+4. EC304PC - Digital Logic Design
+5. EC305PC - Signals and Systems
+6. EC306PC - Analog Circuits Laboratory
+7. EC307PC - Digital Logic Design Laboratory
+8. EC308PC - Basic Simulation Laboratory
+9. MC309 - Constitution of India
+
+II YEAR - SEMESTER II
+
+1. EC401PC - Probability Theory and Stochastic Processes
+2. EC402PC - Electromagnetic Fields and Transmission Lines
+3. EC403PC - Analog and Digital Communications
+4. EC404PC - Linear and Digital IC Applications
+5. EC405PC - Electronic Circuit Analysis
+6. EC406PC - Analog and Digital Communications Laboratory
+7. EC407PC - Linear and Digital IC Applications Laboratory
+8. EC408PC - Electronic Circuit Analysis Laboratory
+9. EC409PC - Real Time Project / Field Based Project
+10. MC410 - Gender Sensitization Lab
+
+III YEAR - SEMESTER I
+
+1. EC501PC - Microcontrollers
+2. EC502PC - IoT Architectures and Protocols
+3. EC503PC - Control Systems
+4. SM504MS - Business Economics and Financial Analysis
+5. Professional Elective - I
+6. EC505PC - Microcontrollers Laboratory
+7. EC506PC - IoT Architectures and Protocols Laboratory
+8. EN508HS - Advanced English Communication Skills Laboratory
+9. MC510 - Intellectual Property Rights
+
+III YEAR - SEMESTER II
+
+1. EC601PC - Antennas and Wave Propagation
+2. EC602PC - Digital Signal Processing
+3. EC603PC - CMOS VLSI Design
+4. Professional Elective - II
+5. Open Elective - I
+6. EC604PC - Digital Signal Processing Laboratory
+7. EC605PC - CMOS VLSI Design Laboratory
+8. EC606PC - Advanced Communication Laboratory
+9. EC607PC - Industry Oriented Mini Project / Internship
+10. MC609 - Environmental Science (Lateral-entry students only)
+
+IV YEAR - SEMESTER I
+
+1. EC701PC - Microwave and Optical Communications
+2. Professional Elective - III
+3. Professional Elective - IV
+4. Open Elective - II
+5. EC702PC - Professional Practice, Law and Ethics
+6. EC703PC - Microwave and Optical Communications Laboratory
+7. EC704PC - Project Stage - I
+
+IV YEAR - SEMESTER II
+
+1. Professional Elective - V
+2. Professional Elective - VI
+3. Open Elective - III
+4. EC801PC - Project Stage - II including Seminar
+
+PROFESSIONAL ELECTIVE - I
+
+1. EC511PE - Computer Organization and Operating Systems
+2. EC512PE - Data Communications and Computer Networks
+3. EC513PE - Electronic Measurements and Instrumentation
+
+PROFESSIONAL ELECTIVE - II
+
+1. EC621PE - Digital Image Processing
+2. EC622PE - Mobile Communications and Networks
+3. EC623PE - Embedded System Design
+
+PROFESSIONAL ELECTIVE - III
+
+1. EC731PE - Radar Systems
+2. EC732PE - CMOS Analog IC Design
+3. EC733PE - Artificial Neural Networks
+
+PROFESSIONAL ELECTIVE - IV
+
+1. EC741PE - Network Security and Cryptography
+2. EC742PE - Satellite Communications
+3. EC743PE - Biomedical Instrumentation
+
+PROFESSIONAL ELECTIVE - V
+
+1. EC851PE - Artificial Intelligence
+2. EC852PE - 5G and Beyond Communications
+3. EC853PE - Machine Learning
+
+PROFESSIONAL ELECTIVE - VI
+
+1. EC861PE - Multimedia Database Management Systems
+2. EC862PE - System on Chip Architecture
+3. EC863PE - Wireless Sensor Networks
+
+OPEN ELECTIVE - I
+
+1. Fundamentals of Internet of Things
+2. Principles of Signal Processing
+3. Digital Electronics for Engineering
+
+OPEN ELECTIVE - II
+
+1. Electronic Sensors
+2. Electronics for Health Care
+3. Telecommunications for Society
+
+OPEN ELECTIVE - III
+
+1. Measuring Instruments
+2. Communication Technologies
+3. Fundamentals of Social Networks
+
+IMPORTANT COURSE STRUCTURE NOTES
+
+1. This file represents JNTUH B.Tech Electronics and Communication Engineering under the R22 regulation.
+2. Do not use this file as the syllabus for CSE, CSE (AI & ML), Mechanical Engineering, or Civil Engineering.
+3. Answer semester-wise questions using the correct year and semester.
+4. Preserve the official course codes and subject names.
+5. Keep Professional Electives separate from Open Electives.
+6. The subjects listed under each Professional Elective group are choices. They are not all compulsory.
+7. Do not assume which elective a student has selected.
+8. Open Elective subjects must be treated separately from Professional Electives.
+9. Environmental Science in III Year - Semester II is for lateral-entry students only.
+10. MC courses are evaluated as satisfactory or unsatisfactory.
+11. Do not invent subject codes, subjects, or semester details.
+12. If a requested subject is not listed, state that it is not available in this course structure.
+13. Do not invent unit-wise syllabus content based only on a subject title.
+14. Use the detailed official syllabus document when answering unit-wise subject questions.
+15. Distinguish official syllabus information from general ECE explanations and career guidance.
+16. Do not assume that similar subject names in ECE and other branches have identical syllabi.
+17. Preserve the distinction between core subjects, laboratory subjects, Professional Electives, and Open Electives.
+
+IMPORTANT ELECTRONICS AND COMMUNICATION ENGINEERING AREAS
+
+1. Electronic Devices and Circuits
+2. Analog and Digital Electronics
+3. Digital Logic Design
+4. Network Analysis and Synthesis
+5. Signals and Systems
+6. Analog and Digital Communication
+7. Electromagnetic Fields and Transmission Lines
+8. Microcontrollers and Embedded Systems
+9. Internet of Things
+10. Control Systems
+11. Antennas and Wave Propagation
+12. Digital Signal Processing
+13. CMOS VLSI Design
+14. Microwave and Optical Communications
+15. Computer Networks and Communication Technologies
+
+SOURCE INFORMATION
+
+DOCUMENT:
+R22 B.Tech Electronics and Communication Engineering Course Structure and Syllabus
+
+UNIVERSITY:
+Jawaharlal Nehru Technological University Hyderabad
+
+REGULATION:
+R22
+
+APPLICABLE FROM:
+Academic Year 2022-23
+
+OFFICIAL JNTUH PDF:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.ECECourseStructureSyllabus.pdf
+
+DOCUMENT LENGTH:
+138 PAGES
+
+SOURCE NOTE:
+The semester-wise subjects, course codes, Professional Elective lists, and Open Elective lists are based on the official JNTUH R22 ECE course structure.
+
+For unit-wise subject questions, use the detailed official syllabus rather than generating unit contents from the subject title.

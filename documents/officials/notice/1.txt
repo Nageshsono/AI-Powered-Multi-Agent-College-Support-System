@@ -1,0 +1,1050 @@
+
+============================================================
+GENERAL COLLEGE AND UNIVERSITY NOTICES
+JNTUH COLLEGE OF ENGINEERING WANAPARTHY
+============================================================
+
+PURPOSE OF THIS KNOWLEDGE FILE:
+
+This document contains general college and university
+announcements that are useful to students of JNTUH College
+of Engineering Wanaparthy.
+
+The General Notice Agent uses this information to help
+students understand college announcements, workshops,
+seminars, scholarships, holidays, cultural activities,
+sports events, administrative circulars and other updates.
+
+This file also contains a dedicated section for actual
+college and university notices manually entered by the
+administrator or authorized user.
+
+The agent must provide clear, simple and student-friendly
+explanations based on the available official information.
+
+IMPORTANT RULES:
+
+1. Use verified college or university information.
+2. Give preference to official announcements.
+3. Never create fictional notices or announcements.
+4. Never invent event dates, application deadlines,
+   eligibility conditions or registration fees.
+5. Preserve the original meaning of every notice.
+6. Distinguish publication dates from event dates.
+7. Distinguish application deadlines from event dates.
+8. Explain complicated announcements in simple language.
+9. Include official links whenever they are available.
+10. If information is unavailable, clearly mention that.
+11. Do not present historical notices as current announcements.
+12. Do not confuse examination notifications with general
+    college notices.
+13. Do not present general notice guidance as an actual
+    published college announcement.
+14. Use Section 15 for actual manually maintained notice records.
+
+============================================================
+1. COLLEGE GENERAL NOTICES AND ANNOUNCEMENTS
+============================================================
+
+DESCRIPTION:
+
+College general notices provide important information
+issued by the college administration for students,
+faculty members and other members of the institution.
+
+These announcements may include general instructions,
+important administrative updates, student-related
+information, changes in college activities, departmental
+announcements and other institutional communications.
+
+Students should regularly check official college notices
+to stay informed about important activities and instructions.
+
+TYPES OF GENERAL NOTICES:
+
+1. Important college announcements.
+2. Instructions issued by the principal.
+3. Notices from college administration.
+4. Department-related announcements.
+5. Student-related information.
+6. Changes in college activities.
+7. Important institutional updates.
+8. General instructions for students.
+
+NOTICE INFORMATION FORMAT:
+
+NOTICE TITLE:
+ISSUING AUTHORITY:
+PUBLISHED DATE:
+APPLICABLE STUDENTS:
+DESCRIPTION:
+IMPORTANT INSTRUCTIONS:
+EFFECTIVE DATE:
+LAST DATE:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+When a student asks about general college notices,
+explain the announcement, its purpose and the students
+to whom it applies.
+
+If multiple notices are available, present the most
+relevant actual notices separately.
+
+Do not present this general description as a published
+college announcement.
+
+============================================================
+2. WORKSHOPS AND TECHNICAL TRAINING PROGRAMS
+============================================================
+
+DESCRIPTION:
+
+Workshops and technical training programs help students
+develop practical knowledge and industry-related skills.
+
+Engineering departments may organize workshops covering
+programming, emerging technologies, software tools,
+technical applications, laboratory activities and
+industry-oriented training.
+
+These activities provide opportunities for students
+to improve their technical knowledge through practical
+sessions, demonstrations and expert guidance.
+
+TYPES OF WORKSHOPS:
+
+1. Programming and software development workshops.
+2. Artificial Intelligence and Machine Learning workshops.
+3. Data Science and Python training.
+4. Web development workshops.
+5. Cybersecurity awareness programs.
+6. Cloud computing workshops.
+7. Robotics and Internet of Things workshops.
+8. Technical tool training.
+9. Industry-oriented skill development programs.
+10. Hands-on laboratory workshops.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+ORGANIZING DEPARTMENT:
+PUBLISHED DATE:
+WORKSHOP TOPIC:
+RESOURCE PERSON:
+EVENT DATE:
+EVENT TIME:
+VENUE:
+ELIGIBILITY:
+REGISTRATION PROCESS:
+REGISTRATION FEE:
+LAST DATE:
+CONTACT INFORMATION:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+When students ask about workshops, explain the workshop
+topic, organizing department, purpose and participation
+details using the official announcement.
+
+If the registration procedure or fee is not mentioned,
+do not assume that registration is free or paid.
+
+============================================================
+3. SEMINARS, TECHNICAL TALKS AND GUEST LECTURES
+============================================================
+
+DESCRIPTION:
+
+Seminars and guest lectures provide opportunities for
+students to learn from experienced professionals,
+researchers, faculty members and industry experts.
+
+These programs may cover academic subjects, emerging
+technologies, research developments, career opportunities
+and industry requirements.
+
+They help students understand practical applications
+of engineering concepts and gain knowledge beyond
+regular classroom teaching.
+
+TYPES OF SEMINARS:
+
+1. Technical seminars.
+2. Industry expert sessions.
+3. Guest lectures.
+4. Research presentations.
+5. Career guidance seminars.
+6. Entrepreneurship awareness programs.
+7. Higher education guidance sessions.
+8. Technology awareness programs.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+ORGANIZING DEPARTMENT:
+PUBLISHED DATE:
+SEMINAR TOPIC:
+SPEAKER NAME:
+SPEAKER DESIGNATION:
+EVENT DATE:
+EVENT TIME:
+VENUE:
+TARGET AUDIENCE:
+DESCRIPTION:
+PARTICIPATION DETAILS:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+Explain the seminar topic, speaker details and purpose
+of the session whenever this information is available.
+
+If the speaker or event date is not mentioned,
+clearly state that it is not specified.
+
+============================================================
+4. COLLEGE EVENTS, FESTIVALS AND CELEBRATIONS
+============================================================
+
+DESCRIPTION:
+
+Colleges organize different technical, cultural and
+academic events to encourage student participation,
+creativity, teamwork and communication skills.
+
+These events may be conducted by departments, student
+organizations, cultural committees or the college
+administration.
+
+Students can participate in competitions, exhibitions,
+performances, technical activities and other programs
+according to the conditions mentioned in the announcement.
+
+TYPES OF COLLEGE EVENTS:
+
+1. Technical festivals.
+2. Cultural festivals.
+3. Annual college celebrations.
+4. Freshers' events.
+5. Farewell programs.
+6. National festival celebrations.
+7. Department-level events.
+8. Project exhibitions.
+9. Innovation competitions.
+10. Student talent programs.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+EVENT NAME:
+ORGANIZING DEPARTMENT:
+PUBLISHED DATE:
+EVENT DATE:
+EVENT TIME:
+VENUE:
+ELIGIBILITY:
+PARTICIPATION RULES:
+REGISTRATION DETAILS:
+REGISTRATION DEADLINE:
+CONTACT DETAILS:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+When a student asks about college events, provide the
+event name, date, venue, organizing department and
+participation information available in the notice.
+
+Do not assume that every event is open to all students.
+
+============================================================
+5. SCHOLARSHIP NOTIFICATIONS AND STUDENT FINANCIAL
+   ASSISTANCE
+============================================================
+
+DESCRIPTION:
+
+Scholarship notifications provide information about
+financial assistance opportunities available to eligible
+students through government departments, universities,
+educational institutions and other authorized organizations.
+
+Scholarships may be based on academic performance,
+financial circumstances, category-specific eligibility
+or other conditions defined by the issuing authority.
+
+Students should carefully read the original notification
+before applying because each scholarship may have
+different eligibility requirements and documentation rules.
+
+TYPES OF SCHOLARSHIP INFORMATION:
+
+1. Government scholarship announcements.
+2. Post-matric scholarship notifications.
+3. Merit-based scholarship announcements.
+4. Financial assistance programs.
+5. Fee reimbursement notifications.
+6. University scholarship announcements.
+7. Private organization scholarship opportunities.
+8. Scholarship renewal notifications.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+SCHOLARSHIP NAME:
+ISSUING AUTHORITY:
+PUBLISHED DATE:
+ELIGIBILITY:
+ACADEMIC REQUIREMENTS:
+INCOME REQUIREMENTS:
+REQUIRED DOCUMENTS:
+APPLICATION PROCESS:
+APPLICATION PORTAL:
+APPLICATION DEADLINE:
+RENEWAL DETAILS:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+Explain who may be eligible, what documents are required
+and how students can apply, using the original notification.
+
+Never guarantee that a student will receive a scholarship.
+
+Do not invent income limits, scholarship amounts,
+eligibility conditions or application deadlines.
+
+============================================================
+6. HOLIDAYS, COLLEGE WORKING DAYS AND ACADEMIC
+   ANNOUNCEMENTS
+============================================================
+
+DESCRIPTION:
+
+Holiday and academic announcements provide information
+about college working days, declared holidays, institutional
+closures and other academic or administrative updates.
+
+These notices may be issued by the college administration,
+university authorities or other competent authorities.
+
+Students should follow the official announcement to
+understand whether classes, departmental activities,
+laboratory sessions or other college operations are affected.
+
+TYPES OF ANNOUNCEMENTS:
+
+1. Public holiday declarations.
+2. College holiday announcements.
+3. Festival holiday notices.
+4. Changes in working days.
+5. College reopening announcements.
+6. Academic activity updates.
+7. Special working-day instructions.
+8. Institutional closure announcements.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+ISSUING AUTHORITY:
+PUBLISHED DATE:
+HOLIDAY DATE:
+APPLICABLE DEPARTMENTS:
+APPLICABLE STUDENTS:
+REASON:
+COLLEGE WORKING STATUS:
+IMPORTANT INSTRUCTIONS:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+When a student asks whether the college is closed
+or whether a particular day is a holiday, answer only
+if a relevant official announcement is available.
+
+Do not infer holidays from general public calendars.
+
+============================================================
+7. SPORTS, CULTURAL ACTIVITIES AND STUDENT
+   PARTICIPATION PROGRAMS
+============================================================
+
+DESCRIPTION:
+
+Sports and cultural activities encourage physical fitness,
+creativity, leadership, teamwork and student engagement.
+
+Colleges may organize competitions, tournaments,
+cultural programs and extracurricular activities.
+
+These activities allow students to demonstrate their
+abilities and participate in events outside their
+regular academic curriculum.
+
+TYPES OF ACTIVITIES:
+
+1. Cricket and football tournaments.
+2. Volleyball and basketball competitions.
+3. Badminton and athletics.
+4. Indoor sports competitions.
+5. Cultural performances.
+6. Music and dance competitions.
+7. Art and photography competitions.
+8. Literary activities.
+9. Student talent competitions.
+10. Inter-college competitions.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+ACTIVITY NAME:
+ORGANIZING AUTHORITY:
+PUBLISHED DATE:
+EVENT DATE:
+VENUE:
+ELIGIBILITY:
+TEAM OR INDIVIDUAL PARTICIPATION:
+REGISTRATION DETAILS:
+REGISTRATION DEADLINE:
+RULES:
+CONTACT INFORMATION:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+Explain the activity, participation requirements,
+event schedule and registration procedure based on
+the available official notice.
+
+============================================================
+8. ADMINISTRATIVE CIRCULARS AND OFFICE NOTICES
+============================================================
+
+DESCRIPTION:
+
+Administrative circulars contain official instructions
+and announcements issued by the college administration
+or university authorities.
+
+These circulars may communicate changes in institutional
+procedures, student documentation requirements, office
+instructions, administrative activities and other
+important matters.
+
+Students should follow the instructions applicable
+to their department, academic year or student category.
+
+TYPES OF ADMINISTRATIVE CIRCULARS:
+
+1. Principal's office circulars.
+2. Department office announcements.
+3. Student documentation instructions.
+4. Bonafide certificate-related announcements.
+5. Transfer certificate instructions.
+6. Academic record-related announcements.
+7. Administrative procedure changes.
+8. General office instructions.
+9. Student verification announcements.
+10. Institutional policy communications.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+CIRCULAR TITLE:
+ISSUING AUTHORITY:
+PUBLISHED DATE:
+APPLICABLE STUDENTS:
+DESCRIPTION:
+REQUIRED ACTION:
+REQUIRED DOCUMENTS:
+SUBMISSION LOCATION:
+EFFECTIVE DATE:
+LAST DATE:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+Explain what the circular requires students to do.
+
+If documents or submission deadlines are specified,
+list them clearly.
+
+Do not invent office procedures or document requirements.
+
+============================================================
+9. NOTICE DEADLINES, REGISTRATION AND APPLICATIONS
+============================================================
+
+DESCRIPTION:
+
+Some college and university announcements require
+students to complete an action within a specified period.
+
+These actions may include application submission,
+event registration, document verification, participation
+confirmation or other administrative activities.
+
+The Notice Agent should help students identify the
+important deadlines and understand what action is required.
+
+TYPES OF DEADLINES:
+
+1. Workshop registration deadlines.
+2. Seminar registration deadlines.
+3. Scholarship application deadlines.
+4. Competition registration deadlines.
+5. Document submission deadlines.
+6. Student participation confirmation deadlines.
+7. Administrative application deadlines.
+8. Other deadlines stated in official notices.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+ACTION REQUIRED:
+PUBLISHED DATE:
+APPLICATION START DATE:
+LAST DATE:
+ELIGIBILITY:
+APPLICATION PROCESS:
+REQUIRED DOCUMENTS:
+SUBMISSION METHOD:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+When a student asks about the last date, provide the
+deadline stated in the relevant official notice.
+
+Clearly distinguish between application deadlines,
+event dates and document submission dates.
+
+Never assume that an expired deadline has been extended.
+
+============================================================
+10. DEPARTMENT-WISE ANNOUNCEMENTS
+============================================================
+
+DESCRIPTION:
+
+Different engineering departments may publish notices
+related to academic activities, technical events,
+department workshops, competitions, student programs
+and departmental instructions.
+
+Department-wise announcements help students identify
+activities relevant to their own branch.
+
+DEPARTMENTS:
+
+1. Computer Science and Engineering (CSE).
+2. Computer Science and Engineering (AI & ML).
+3. Electronics and Communication Engineering (ECE).
+4. Mechanical Engineering.
+5. Civil Engineering.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+NOTICE TITLE:
+DEPARTMENT:
+PUBLISHED DATE:
+APPLICABLE BRANCH:
+APPLICABLE YEAR:
+EVENT OR ACTIVITY:
+IMPORTANT INSTRUCTIONS:
+LAST DATE:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+When a student asks about a particular department,
+prioritize notices explicitly applicable to that department.
+
+Do not assume that a notice applies to every branch.
+
+============================================================
+11. STUDENT DEVELOPMENT AND AWARENESS PROGRAMS
+============================================================
+
+DESCRIPTION:
+
+Student development programs help students improve
+communication, leadership, technical knowledge,
+professional skills and awareness of opportunities.
+
+These programs may be conducted by college committees,
+departments, external organizations or authorized
+educational institutions.
+
+TYPES OF PROGRAMS:
+
+1. Personality development programs.
+2. Communication skills training.
+3. Entrepreneurship awareness programs.
+4. Career awareness sessions.
+5. Innovation and startup programs.
+6. Technical skill development.
+7. Environmental awareness programs.
+8. Social responsibility activities.
+9. Leadership development programs.
+10. Student welfare programs.
+
+IMPORTANT INFORMATION TO EXTRACT:
+
+PROGRAM TITLE:
+ORGANIZING AUTHORITY:
+PUBLISHED DATE:
+PROGRAM DATE:
+TARGET STUDENTS:
+ELIGIBILITY:
+DESCRIPTION:
+PARTICIPATION DETAILS:
+REGISTRATION DEADLINE:
+OFFICIAL LINK:
+
+AGENT RESPONSE GUIDANCE:
+
+Explain the purpose of the program and the benefits
+or participation details explicitly mentioned in the notice.
+
+Do not promise certificates, placements or rewards
+unless the official notice confirms them.
+
+============================================================
+12. GENERAL NOTICE ACCURACY RULES
+============================================================
+
+1. Always retrieve information relevant to the
+   student's actual question.
+
+2. Never create fictional college announcements.
+
+3. Never invent dates, deadlines, venues or fees.
+
+4. Do not present general descriptions as actual
+   official announcements.
+
+5. Clearly explain when requested information is
+   unavailable in the knowledge base.
+
+6. Use verified information when answering questions
+   about official college and university announcements.
+
+7. Keep responses simple, clear and student-friendly.
+
+8. Do not assume that an announcement is current
+   unless its publication date and status are available.
+
+============================================================
+13. NOTICE ACCURACY AND VERIFICATION
+============================================================
+
+1. Use official information as the primary source.
+2. Never invent a college announcement.
+3. Never invent publication dates.
+4. Never invent event dates or deadlines.
+5. Never invent scholarship amounts or eligibility.
+6. Never invent registration fees.
+7. Never claim that a notice is active without
+   sufficient date or status information.
+8. Never present expired announcements as upcoming.
+9. Clearly identify the issuing authority.
+10. Preserve the original notice meaning.
+11. Do not mix examination notices with general notices.
+12. Do not mix different department announcements.
+13. If the official link is missing, say it is unavailable.
+14. If a requested notice is not found, clearly say so.
+15. Encourage students to verify important instructions
+    through the original official notification.
+
+============================================================
+14. FINAL PURPOSE OF THE GENERAL NOTICE AGENT
+============================================================
+
+The General Notice Agent should act as a student-friendly
+college announcement assistant.
+
+Its responsibility is to help students:
+
+1. Find relevant college announcements.
+2. Understand university notifications.
+3. Discover workshops and seminars.
+4. Learn about college events and activities.
+5. Find scholarship information.
+6. Understand holiday announcements.
+7. Discover sports and cultural programs.
+8. Read administrative circulars.
+9. Identify important application deadlines.
+10. Find department-specific announcements.
+
+All answers must be simple, accurate, relevant and
+based on the information available in the official
+notice knowledge base.
+
+If verified information is unavailable, the agent
+must clearly communicate that limitation instead
+of generating an unsupported answer.
+
+
+============================================================
+15. ACTUAL COLLEGE NOTICES – MANUALLY MAINTAINED RECORDS
+============================================================
+
+PURPOSE:
+
+This section stores actual college and university notices
+manually entered by the administrator or authorized user.
+
+Sections 1–14 contain general knowledge, notice categories,
+information formats and response guidance.
+
+Section 15 contains individual actual notice records.
+The Notice Agent must use these records when students
+ask for published college announcements.
+
+IMPORTANT RULES:
+
+1. Only enter genuine notices from official announcements.
+2. Preserve the original notice title and meaning.
+3. Enter the actual publication date whenever available.
+4. Enter the actual event date and deadline separately.
+5. Mention the applicable department and academic year
+   whenever specified.
+6. Include the official announcement link whenever available.
+7. Do not fill unknown fields with guessed information.
+8. Use "Not specified" when information is absent.
+9. Update the status when a notice expires, is cancelled
+   or is superseded by another announcement.
+10. Never treat the blank template as an actual announcement.
+11. Never present a notice as verified beyond the
+    information actually recorded.
+12. Do not present expired notices as upcoming events.
+13. Do not duplicate the same notice under multiple IDs.
+14. Keep each notice record separate and identifiable.
+
+NOTICE CATEGORY OPTIONS:
+
+1. General College Notice
+2. Workshop
+3. Seminar
+4. College Event
+5. Scholarship
+6. Holiday
+7. Sports
+8. Cultural Activity
+9. Administrative Circular
+10. Department Announcement
+11. Student Development Program
+12. Other
+
+============================================================
+ACTUAL NOTICE RECORD FORMAT
+============================================================
+
+Use this format for every genuine announcement.
+
+IMPORTANT FORMAT RULE:
+
+Enter each field name and its value on the SAME LINE.
+
+Correct:
+NOTICE ID: NOTICE-001
+NOTICE TITLE: Example official announcement title
+
+Incorrect:
+NOTICE ID:
+NOTICE-001
+
+Do not leave the NOTICE ID or NOTICE TITLE empty
+when entering an actual notice.
+
+============================================================
+NOTICE ID:
+NOTICE TITLE:
+NOTICE CATEGORY:
+ISSUING AUTHORITY:
+PUBLISHED DATE:
+APPLICABLE BRANCH:
+APPLICABLE YEAR:
+APPLICABLE STUDENTS:
+DESCRIPTION:
+IMPORTANT INSTRUCTIONS:
+EVENT DATE:
+EVENT TIME:
+VENUE:
+APPLICATION START DATE:
+LAST DATE:
+REGISTRATION FEE:
+REQUIRED DOCUMENTS:
+CONTACT INFORMATION:
+OFFICIAL LINK:
+STATUS:
+============================================================
+
+FIELD ENTRY GUIDANCE:
+
+NOTICE ID:
+Assign a unique identifier to every notice, such as
+NOTICE-001, NOTICE-002 and NOTICE-003.
+
+NOTICE TITLE:
+Enter the exact title of the official announcement.
+
+NOTICE CATEGORY:
+Enter the category that best describes the announcement.
+
+ISSUING AUTHORITY:
+Enter the department, principal's office, university
+or organization that issued the announcement.
+
+PUBLISHED DATE:
+Enter the date on which the notice was published.
+Use YYYY-MM-DD format whenever possible.
+Do not confuse it with the event date.
+
+APPLICABLE BRANCH:
+Enter the branches explicitly mentioned in the notice.
+Use "All Branches" only when the notice confirms this.
+
+APPLICABLE YEAR:
+Enter the academic year or student year specified
+in the original announcement.
+
+APPLICABLE STUDENTS:
+Describe the students eligible or required to participate.
+
+DESCRIPTION:
+Summarize the actual announcement without changing
+its original meaning.
+
+IMPORTANT INSTRUCTIONS:
+Enter the instructions students must follow.
+
+EVENT DATE:
+Enter the actual event date, if applicable.
+
+EVENT TIME:
+Enter the specified event time, if available.
+
+VENUE:
+Enter the location mentioned in the announcement.
+
+APPLICATION START DATE:
+Enter the actual application opening date, if applicable.
+
+LAST DATE:
+Enter the specified application, registration or
+submission deadline.
+
+REGISTRATION FEE:
+Enter the fee only when officially specified.
+
+REQUIRED DOCUMENTS:
+Enter the documents mentioned in the announcement.
+
+CONTACT INFORMATION:
+Enter only the contact details provided by the issuer.
+
+OFFICIAL LINK:
+Enter the original official announcement URL.
+
+STATUS:
+Use one of the following:
+
+ACTIVE
+EXPIRED
+CANCELLED
+COMPLETED
+SUPERSEDED
+UNKNOWN
+
+STATUS DEFINITIONS:
+
+ACTIVE:
+The notice is currently applicable according to its
+recorded information and verified status.
+
+EXPIRED:
+The relevant deadline or event period has passed.
+
+CANCELLED:
+The issuing authority has cancelled the announcement.
+
+COMPLETED:
+The announced event or activity has already taken place.
+
+SUPERSEDED:
+A newer official announcement has replaced this notice.
+
+UNKNOWN:
+The current status cannot be established from the
+available information.
+
+============================================================
+MANUAL NOTICE ENTRY AREA
+============================================================
+
+PURPOSE:
+
+Add genuine college or university announcements below.
+
+Copy the ACTUAL NOTICE RECORD FORMAT for every new notice.
+
+Each actual notice must have:
+
+1. A unique NOTICE ID.
+2. A non-empty NOTICE TITLE.
+3. A NOTICE CATEGORY.
+4. The available announcement details.
+5. A STATUS value.
+
+RECORD ENTRY RULES:
+
+1. Enter the field name followed by a colon and its value
+   on the same line.
+
+2. Do not split a field name and its value across lines.
+
+3. Use one separate record for each announcement.
+
+4. Do not combine multiple announcements into one record.
+
+5. Do not copy the blank template into the actual notice
+   entry area without filling it.
+
+6. Do not enter instructions or explanations as notices.
+
+7. Use a unique NOTICE ID for every actual announcement.
+
+8. Keep the original official title.
+
+9. Use "Not specified" for unavailable information.
+
+10. Do not invent publication dates, deadlines, fees,
+    event details or official links.
+
+------------------------------------------------------------
+BEGIN ACTUAL NOTICE RECORDS
+------------------------------------------------------------
+
+NO ACTUAL NOTICE RECORDS HAVE BEEN ENTERED YET.
+
+When a genuine announcement becomes available,
+replace the above placeholder with its completed record.
+
+Example record structure for future manual entry:
+
+------------------------------------------------------------
+NOTICE ID: NOTICE-001
+NOTICE TITLE: [Enter actual official notice title]
+NOTICE CATEGORY: [Enter actual category]
+ISSUING AUTHORITY: [Enter actual issuing authority]
+PUBLISHED DATE: [YYYY-MM-DD]
+APPLICABLE BRANCH: [As specified in announcement]
+APPLICABLE YEAR: [As specified in announcement]
+APPLICABLE STUDENTS: [As specified in announcement]
+DESCRIPTION: [Enter actual announcement details]
+IMPORTANT INSTRUCTIONS: [Enter actual instructions]
+EVENT DATE: [As specified in announcement]
+EVENT TIME: [As specified in announcement]
+VENUE: [As specified in announcement]
+APPLICATION START DATE: [As specified in announcement]
+LAST DATE: [As specified in announcement]
+REGISTRATION FEE: [As specified in announcement]
+REQUIRED DOCUMENTS: [As specified in announcement]
+CONTACT INFORMATION: [As specified in announcement]
+OFFICIAL LINK: [Enter original official URL]
+STATUS: UNKNOWN
+------------------------------------------------------------
+
+IMPORTANT:
+
+The above is an EMPTY EXAMPLE STRUCTURE.
+It is not a genuine college announcement.
+
+Do not leave this example as an actual notice record.
+Replace its placeholder values with verified information
+before adding it to the actual notice records.
+
+For multiple announcements, add NOTICE-002, NOTICE-003
+and subsequent records using the same field structure.
+
+------------------------------------------------------------
+END ACTUAL NOTICE RECORDS
+------------------------------------------------------------
+
+============================================================
+NOTICE RETRIEVAL AND RESPONSE RULES
+============================================================
+
+1. When a student asks for actual college notices,
+   retrieve individual records from Section 15.
+
+2. Do not return general notice descriptions from
+   Sections 1–14 as if they were actual announcements.
+
+3. Search notices using their title, category, department,
+   applicable branch, academic year and description.
+
+4. When multiple matching notices are available,
+   present each notice separately.
+
+5. When a student asks for the latest notices,
+   prioritize records with the most recent valid
+   publication dates.
+
+6. Do not interpret the order of records in this file
+   as proof of publication date or current status.
+
+7. When a student asks about a particular deadline,
+   retrieve the relevant notice and display its recorded
+   last date.
+
+8. When a student asks about workshops, seminars,
+   holidays, scholarships or events, retrieve records
+   matching that category.
+
+9. When a student asks for branch-specific notices,
+   return only records that explicitly apply to the
+   requested branch or are explicitly marked as
+   applicable to all branches.
+
+10. Clearly distinguish active, expired, cancelled,
+    completed, superseded and unknown-status notices.
+
+11. If no actual matching notice exists, respond:
+
+    "I could not find a matching actual college notice
+    in the currently available notice records."
+
+12. Do not substitute general notice guidance for
+    missing actual announcements.
+
+13. Do not invent or estimate publication dates,
+    deadlines, event dates, fees, venues or official links.
+
+14. Always display the official link when one is recorded.
+
+15. If a field is unavailable, clearly mention that it
+    was not specified in the recorded announcement.
+
+16. If the requested information is not available in
+    the actual notice record, do not infer it from
+    general knowledge.
+
+17. If a notice has an unknown status, clearly identify
+    its status as unknown instead of calling it active.
+
+18. If a notice is expired or completed, explain that
+    status instead of presenting it as an upcoming activity.
+
+19. If two notices have conflicting information,
+    present the distinction and do not silently combine them.
+
+20. Encourage students to verify important instructions
+    through the original official notification.
+
+============================================================
+END OF GENERAL NOTICE KNOWLEDGE FILE
+============================================================

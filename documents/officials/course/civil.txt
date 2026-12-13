@@ -1,0 +1,374 @@
+JNTUH B.TECH CIVIL ENGINEERING
+
+R22 COURSE STRUCTURE AND BRANCH INFORMATION
+
+UNIVERSITY: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD
+
+PROGRAMME: BACHELOR OF TECHNOLOGY
+
+BRANCH: CIVIL ENGINEERING
+
+BRANCH CODE: CE
+
+REGULATION: R22
+
+APPLICABLE FROM: ACADEMIC YEAR 2022-23
+
+DURATION: FOUR YEARS
+
+TOTAL SEMESTERS: EIGHT
+
+
+1. ABOUT CIVIL ENGINEERING
+
+Civil Engineering is an engineering branch concerned with the planning, design, construction and maintenance of infrastructure and the built environment.
+
+It includes buildings, bridges, roads, dams, airports, water supply systems, drainage systems and other public infrastructure.
+
+Civil Engineering combines engineering science, mathematics, construction technology, environmental science and design principles to develop safe and sustainable infrastructure.
+
+
+2. MAIN AREAS OF CIVIL ENGINEERING
+
+1. Structural Engineering
+2. Geotechnical Engineering
+3. Transportation Engineering
+4. Environmental Engineering
+5. Water Resources Engineering
+6. Surveying and Geomatics
+7. Construction Materials and Technology
+8. Hydraulics and Fluid Mechanics
+9. Concrete Technology
+10. Foundation Engineering
+11. Construction Planning and Management
+12. Remote Sensing and GIS
+
+
+3. I YEAR - SEMESTER I
+
+1. MA101BS - Matrices and Calculus
+
+2. PH102BS - Applied Physics
+
+3. ME103ES - C Programming and Data Structures
+
+4. ME104ES - Engineering Workshop
+
+5. EN105HS - English for Skill Enhancement
+
+6. CE106ES - Elements of Civil Engineering
+
+7. PH107BS - Applied Physics Laboratory
+
+8. ME108ES - C Programming and Data Structures Laboratory
+
+9. EN109HS - English Language and Communication Skills Laboratory
+
+10. MC110 - Environmental Science
+
+11. Induction Programme
+
+
+4. I YEAR - SEMESTER II
+
+1. MA201BS - Ordinary Differential Equations and Vector Calculus
+
+2. CH202BS - Engineering Chemistry
+
+3. ME203ES - Computer Aided Engineering Graphics
+
+4. CE204ES - Applied Mechanics
+
+5. CE205PC - Surveying
+
+6. CE206ES - Python Programming Laboratory
+
+7. CH207BS - Engineering Chemistry Laboratory
+
+8. CE208PC - Surveying Laboratory - I
+
+
+5. II YEAR - SEMESTER I
+
+1. MA301BS - Probability and Statistics
+
+2. CE302PC - Building Materials, Construction and Planning
+
+3. CE303PC - Engineering Geology
+
+4. CE304PC - Strength of Materials - I
+
+5. CE305PC - Fluid Mechanics
+
+6. CE306PC - Surveying Laboratory - II
+
+7. CE307PC - Strength of Materials Laboratory
+
+8. CE308PC - Computer Aided Drafting Laboratory
+
+9. MC309 - Constitution of India
+
+
+6. II YEAR - SEMESTER II
+
+1. CE401PC - Basic Electrical and Electronics Engineering
+
+2. CE402PC - Concrete Technology
+
+3. CE403PC - Strength of Materials - II
+
+4. CE404PC - Hydraulics and Hydraulics Machinery
+
+5. CE405PC - Structural Analysis - I
+
+6. CE406PC - Fluid Mechanics and Hydraulics Machinery Laboratory
+
+7. CE407PC - Basic Electrical and Electronics Engineering Laboratory
+
+8. CE408PC - Concrete Technology Laboratory
+
+9. CE409PC - Real-time Research Project / Field-Based Project
+
+10. MC410 - Gender Sensitization Laboratory
+
+
+7. III YEAR - SEMESTER I
+
+1. CE501PC - Structural Analysis - II
+
+2. CE502PC - Geotechnical Engineering
+
+3. CE503PC - Structural Engineering - I (RCC)
+
+4. SM504MS - Business Economics and Financial Analysis
+
+5. CE505PC - Transportation Engineering
+
+6. CE506PC - Hydrology and Water Resources Engineering
+
+7. CE507PC - Transportation Engineering Laboratory
+
+8. CE508PC - Geotechnical Engineering Laboratory
+
+9. MC509 - Intellectual Property Rights
+
+
+8. III YEAR - SEMESTER II
+
+1. CE601PC - Environmental Engineering
+
+2. CE602PC - Foundation Engineering
+
+3. CE603PC - Structural Engineering - II (Steel Structures)
+
+4. Professional Elective - I
+
+5. Open Elective - I
+
+6. CE604PC - Environmental Engineering Laboratory
+
+7. CE605PC - Computer Aided Design Laboratory
+
+8. EN508HS - Advanced English Communication Skills Laboratory
+
+9. CE607PC - Industry Oriented Mini Project / Internship
+
+10. MC609 - Environmental Science
+
+IMPORTANT NOTE:
+
+Environmental Science in III Year - Semester II is applicable to lateral-entry students only.
+
+Professional Elective - I and Open Elective - I are elective categories. Students do not study every listed elective option.
+
+
+9. IV YEAR - SEMESTER I
+
+1. CE701PC - Quantity Survey and Valuation
+
+2. CE702PC - Project Management
+
+3. Professional Elective - II
+
+4. Professional Elective - III
+
+5. Professional Elective - IV
+
+6. Open Elective - II
+
+7. CE703PC - Civil Engineering Software Laboratory
+
+8. CE704PC - Project Stage - I
+
+
+10. IV YEAR - SEMESTER II
+
+1. Professional Elective - V
+
+2. Professional Elective - VI
+
+3. Open Elective - III
+
+4. CE801PC - Project Stage - II including Seminar
+
+
+11. PROFESSIONAL ELECTIVE SUBJECTS
+
+PROFESSIONAL ELECTIVE - I
+
+1. CE611PE - Green Building Technologies
+
+2. CE612PE - Geomatic Applications in Civil Engineering
+
+3. CE613PE - Smart Cities Planning and Management
+
+
+PROFESSIONAL ELECTIVE - II
+
+1. CE721PE - Prestressed Concrete
+
+2. CE722PE - Elements of Earthquake Engineering
+
+3. CE723PE - Advanced Structural Analysis
+
+
+PROFESSIONAL ELECTIVE - III
+
+1. CE731PE - Earth Retaining Structures
+
+2. CE732PE - Ground Improvement Techniques
+
+3. CE733PE - Stability Analysis of Slopes
+
+
+PROFESSIONAL ELECTIVE - IV
+
+1. CE741PE - Design of Hydraulic Structures
+
+2. CE742PE - Advanced Water Resources Engineering
+
+3. CE743PE - Ground Water Hydrology
+
+
+PROFESSIONAL ELECTIVE - V
+
+1. CE851PE - Solid Waste Management
+
+2. CE852PE - Environmental Impact Assessment
+
+3. CE853PE - Air Pollution
+
+
+PROFESSIONAL ELECTIVE - VI
+
+1. CE861PE - Airports, Railways and Waterways
+
+2. CE862PE - Pavement Asset Management
+
+3. CE863PE - Pavement Analysis and Design
+
+
+12. OPEN ELECTIVE SUBJECTS
+
+OPEN ELECTIVE - I
+
+The individual subject options are not available in the current source file.
+
+OPEN ELECTIVE - II
+
+The individual subject options are not available in the current source file.
+
+OPEN ELECTIVE - III
+
+The individual subject options are not available in the current source file.
+
+IMPORTANT NOTE:
+
+Open Electives are separate from Professional Electives.
+
+Do not invent Open Elective subject names or course codes. Use the official JNTUH course structure when the individual options are required.
+
+
+13. IMPORTANT CIVIL ENGINEERING CONCEPTS
+
+STRUCTURAL ENGINEERING:
+
+Structural Engineering deals with the analysis and design of buildings, bridges and other structures.
+
+It considers loads, forces, strength, stability, safety and serviceability of structures.
+
+GEOTECHNICAL ENGINEERING:
+
+Geotechnical Engineering deals with soil properties, soil mechanics, foundation systems and ground behaviour.
+
+TRANSPORTATION ENGINEERING:
+
+Transportation Engineering deals with the planning, design, construction and maintenance of roads, highways, railways, airports and transportation systems.
+
+ENVIRONMENTAL ENGINEERING:
+
+Environmental Engineering deals with water treatment, wastewater treatment, solid waste management, pollution control and environmental protection.
+
+WATER RESOURCES ENGINEERING:
+
+Water Resources Engineering deals with hydrology, dams, irrigation, groundwater, water distribution and water management.
+
+SURVEYING:
+
+Surveying involves measuring and mapping land, distances, angles, elevations and geographical features.
+
+CONCRETE TECHNOLOGY:
+
+Concrete Technology deals with cement, aggregates, concrete properties, concrete testing, concrete production and mix design.
+
+FOUNDATION ENGINEERING:
+
+Foundation Engineering deals with the analysis and design of shallow and deep foundations based on structural loads and soil conditions.
+
+CONSTRUCTION MANAGEMENT:
+
+Construction Management deals with project planning, scheduling, estimation, costing, resource management and construction execution.
+
+HYDRAULICS:
+
+Hydraulics deals with the behaviour and movement of fluids, particularly water, in pipes, channels and hydraulic structures.
+
+
+14. LEARNING OBJECTIVES
+
+Students studying Civil Engineering should develop an understanding of:
+
+1. Civil engineering materials and construction methods.
+
+2. Surveying and land measurement.
+
+3. Structural analysis and design.
+
+4. Soil mechanics and foundation design.
+
+5. Fluid mechanics and hydraulics.
+
+6. Transportation systems.
+
+7. Water resources and hydrology.
+
+8. Environmental protection and pollution control.
+
+9. Construction planning and project management.
+
+10. Civil engineering design and drafting tools.
+
+11. Concrete technology and structural materials.
+
+12. Infrastructure planning and sustainable construction.
+
+
+15. IMPORTANT COURSE AGENT ACCURACY RULES
+
+1. This file represents JNTUH B.Tech Civil Engineering under the R22 regulation.
+
+2. Use this file for Civil Engineering branch information and semester-wise course structure.
+
+3. Do not use this file as the syllabus for Mechanical, ECE, CSE or CSE (AI & ML).
+
+4. Answer semester

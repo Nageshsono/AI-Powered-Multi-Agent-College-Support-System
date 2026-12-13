@@ -1,0 +1,1585 @@
+# STUDENT CAREER GUIDANCE – COMPLETE KNOWLEDGE BASE
+## AI-POWERED MULTI-AGENT COLLEGE SUPPORT SYSTEM
+## JNTUH COLLEGE OF ENGINEERING WANAPARTHY
+
+==================================================
+1. INTRODUCTION TO STUDENT CAREER GUIDANCE
+==================================================
+
+Career guidance helps engineering students identify their interests, understand career opportunities, develop technical skills, prepare for jobs and plan their future.
+
+Engineering students can choose different career paths:
+1. Private-sector employment.
+2. Government employment.
+3. Higher education.
+4. Research and development.
+5. Entrepreneurship and startups.
+6. Freelancing and independent work.
+7. International employment.
+
+Students should select career paths according to their interests, academic background, technical knowledge and long-term goals.
+
+==================================================
+2. CAREER OPPORTUNITIES FOR CSE STUDENTS
+==================================================
+
+Computer Science and Engineering students can pursue careers in software development, information technology, data management, networking, cloud computing and cybersecurity.
+
+JOB ROLES:
+
+1. Software Developer
+2. Full Stack Developer
+3. Frontend Developer
+4. Backend Developer
+5. Python Developer
+6. Java Developer
+7. Web Developer
+8. Mobile Application Developer
+9. Data Analyst
+10. Data Engineer
+11. Database Administrator
+12. Cloud Engineer
+13. DevOps Engineer
+14. Cybersecurity Analyst
+15. Network Engineer
+16. Software Testing Engineer
+17. Quality Assurance Engineer
+18. System Administrator
+19. UI/UX Developer
+20. Technical Support Engineer
+
+IMPORTANT TECHNICAL SKILLS:
+
+- C, C++, Java and Python.
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Database Management Systems.
+- Operating Systems.
+- Computer Networks.
+- HTML, CSS and JavaScript.
+- React and Flask.
+- SQL and database technologies.
+- Git and GitHub.
+- Cloud computing fundamentals.
+- Software testing fundamentals.
+
+SUGGESTED PROJECTS:
+
+- Student Management System.
+- Online Examination System.
+- College Support Chatbot.
+- E-Commerce Website.
+- Library Management System.
+- Job Portal.
+- Online Attendance System.
+- Secure Voting System.
+
+==================================================
+CSE CAREER ROADMAP - YEAR-WISE LEARNING PLAN
+==================================================
+
+BRANCH: COMPUTER SCIENCE AND ENGINEERING
+
+FIRST YEAR - PROGRAMMING FUNDAMENTALS
+
+Learning Goals:
+- Learn C programming.
+- Learn Python programming basics.
+- Understand variables, data types, loops and functions.
+- Practise arrays and basic programming problems.
+- Develop logical thinking and problem-solving skills.
+- Improve mathematics and communication skills.
+
+Recommended Activities:
+- Write small programs regularly.
+- Practise basic coding problems.
+- Learn how computers and software work.
+
+SECOND YEAR - CORE COMPUTER SCIENCE
+
+Learning Goals:
+- Learn Data Structures and Algorithms.
+- Understand Object Oriented Programming.
+- Study Database Management Systems and SQL.
+- Learn Operating Systems fundamentals.
+- Understand Computer Networks.
+- Study Software Engineering concepts.
+
+Recommended Activities:
+- Practise searching and sorting algorithms.
+- Solve coding problems regularly.
+- Build small database-driven applications.
+- Learn Git and GitHub.
+
+THIRD YEAR - DEVELOPMENT AND SPECIALIZATION
+
+Learning Goals:
+- Learn HTML, CSS and JavaScript.
+- Learn frontend and backend development.
+- Understand REST APIs and database integration.
+- Develop skills in Python Flask, Django, React or other frameworks.
+- Choose a specialization based on personal interest.
+
+Possible Specializations:
+- Web Development
+- Artificial Intelligence and Machine Learning
+- Data Science
+- Cyber Security
+- Cloud Computing
+- Mobile Application Development
+
+Recommended Activities:
+- Build beginner and intermediate projects.
+- Develop a full-stack application.
+- Participate in internships and technical workshops.
+- Maintain projects on GitHub.
+- Prepare a professional resume.
+
+FOURTH YEAR - PROJECTS AND PLACEMENT PREPARATION
+
+Learning Goals:
+- Revise Data Structures and Algorithms.
+- Prepare DBMS, Operating Systems and Computer Networks.
+- Practise technical interview questions.
+- Improve aptitude and logical reasoning.
+- Develop communication and interview skills.
+
+Recommended Activities:
+- Complete a major final-year project.
+- Prepare project documentation.
+- Participate in mock interviews.
+- Apply for internships and job opportunities.
+- Attend campus and off-campus placement drives.
+- Build a strong technical portfolio.
+
+IMPORTANT ROADMAP GUIDELINES:
+- This is a suggested career roadmap, not an official JNTUH semester-wise syllabus.
+- Students can learn technologies according to their interests.
+- Practise programming consistently.
+- Focus on fundamentals before advanced technologies.
+- Build practical projects to demonstrate skills.
+- Adapt the roadmap to individual career goals.
+
+==================================================
+END OF CSE CAREER ROADMAP
+==================================================
+
+
+
+==================================================
+CAREER OPPORTUNITIES AND SKILLS FOR CSE (AI & ML) STUDENTS
+==================================================
+
+CSE (AI & ML) students can pursue careers in Artificial Intelligence, Machine Learning, Data Science, Deep Learning, Natural Language Processing, Computer Vision, Generative AI and intelligent software development.
+
+1. CAREER OPPORTUNITIES
+
+JOB ROLES:
+
+1. Artificial Intelligence Engineer.
+2. Machine Learning Engineer.
+3. Data Scientist.
+4. Data Analyst.
+5. NLP Engineer.
+6. Computer Vision Engineer.
+7. Deep Learning Engineer.
+8. Generative AI Developer.
+9. AI Software Developer.
+10. Data Engineer.
+11. MLOps Engineer.
+12. Robotics Software Engineer.
+13. AI Research Assistant.
+14. Business Intelligence Analyst.
+
+2. IMPORTANT TECHNICAL SKILLS
+
+A. PROGRAMMING FUNDAMENTALS
+- Python programming.
+- C and Java fundamentals.
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Problem-solving and logical thinking.
+
+B. MATHEMATICS AND STATISTICS
+- Linear Algebra.
+- Matrices and Vectors.
+- Probability.
+- Statistics.
+- Calculus.
+- Optimization techniques.
+- Gradient Descent.
+
+C. DATA SCIENCE AND DATA ANALYSIS
+- NumPy.
+- Pandas.
+- Matplotlib.
+- Seaborn.
+- Data preprocessing.
+- Data cleaning.
+- Exploratory Data Analysis.
+- SQL and database management.
+
+D. MACHINE LEARNING
+- Supervised Learning.
+- Unsupervised Learning.
+- Linear Regression.
+- Logistic Regression.
+- Decision Trees.
+- Random Forest.
+- Support Vector Machines.
+- K-Nearest Neighbors.
+- K-Means Clustering.
+- Model Evaluation.
+- Scikit-learn.
+
+E. DEEP LEARNING
+- Artificial Neural Networks.
+- Perceptrons.
+- Activation Functions.
+- Backpropagation.
+- Convolutional Neural Networks.
+- Recurrent Neural Networks.
+- TensorFlow.
+- PyTorch.
+
+F. NATURAL LANGUAGE PROCESSING
+- Text preprocessing.
+- Tokenization.
+- Stemming and Lemmatization.
+- Sentiment Analysis.
+- Text Classification.
+- Named Entity Recognition.
+- Transformers.
+- Language Models.
+
+G. GENERATIVE AI AND MODERN AI
+- Large Language Models.
+- Prompt Engineering.
+- Embeddings.
+- Vector Databases.
+- Retrieval-Augmented Generation (RAG).
+- AI Agents.
+- Multi-Agent Systems.
+- Responsible AI.
+
+H. COMPUTER VISION
+- Image Processing.
+- OpenCV.
+- Image Classification.
+- Object Detection.
+- Face Recognition.
+- CNN-based applications.
+
+I. SOFTWARE DEVELOPMENT AND DEPLOYMENT
+- HTML, CSS and JavaScript.
+- Flask or FastAPI.
+- REST APIs.
+- Git and GitHub.
+- Jupyter Notebook.
+- VS Code.
+- Linux fundamentals.
+- Model Deployment.
+- Cloud Computing Fundamentals.
+
+3. IMPORTANT TOOLS AND TECHNOLOGIES
+
+- Python: Programming language for AI and ML.
+- NumPy: Numerical computing.
+- Pandas: Data analysis and manipulation.
+- Matplotlib: Data visualization.
+- Scikit-learn: Machine Learning.
+- TensorFlow: Deep Learning.
+- PyTorch: Deep Learning.
+- OpenCV: Computer Vision.
+- NLTK and spaCy: Natural Language Processing.
+- Hugging Face: Pretrained models and NLP.
+- LangChain: LLM application development.
+- FAISS: Vector similarity search.
+- Flask and FastAPI: Backend development.
+- GitHub: Project version control.
+
+4. SUGGESTED PROJECTS
+
+BEGINNER PROJECTS:
+- Student Performance Prediction.
+- House Price Prediction.
+- Spam Email Classification.
+- Student Marks Analysis.
+- Basic Recommendation System.
+
+INTERMEDIATE PROJECTS:
+- Fake News Detection.
+- Sentiment Analysis System.
+- Disease Prediction using ML.
+- Image Classification.
+- Face Recognition Attendance System.
+- Movie Recommendation System.
+
+ADVANCED PROJECTS:
+- College Support Chatbot Using RAG.
+- AI-Based Government Notification Aggregation.
+- Generative AI Question Answering System.
+- Multi-Agent AI Assistant.
+- Real-Time Object Detection.
+- Intelligent Recommendation Platform.
+
+5. RECOMMENDED LEARNING ROADMAP
+
+STAGE 1: PROGRAMMING
+Learn Python, programming fundamentals and problem-solving.
+
+STAGE 2: MATHEMATICS
+Learn linear algebra, probability, statistics and calculus.
+
+STAGE 3: DATA ANALYSIS
+Practice NumPy, Pandas, Matplotlib and SQL.
+
+STAGE 4: MACHINE LEARNING
+Understand algorithms, model training and model evaluation.
+
+STAGE 5: DEEP LEARNING
+Learn neural networks, TensorFlow and PyTorch.
+
+STAGE 6: SPECIALIZATION
+Explore NLP, Computer Vision and Generative AI.
+
+STAGE 7: ADVANCED AI
+Learn LLMs, RAG, embeddings, vector databases and AI agents.
+
+STAGE 8: PROJECT DEVELOPMENT
+Build practical projects and publish them on GitHub.
+
+STAGE 9: CAREER PREPARATION
+Prepare resumes, aptitude, coding tests, technical interviews and internships.
+
+6. CAREER PREPARATION TIPS
+
+- Practice Python programming regularly.
+- Strengthen Data Structures and Algorithms.
+- Understand mathematical concepts behind ML algorithms.
+- Build at least two or three meaningful projects.
+- Maintain a professional GitHub profile.
+- Participate in internships and hackathons.
+- Improve communication and presentation skills.
+- Prepare for technical and aptitude interviews.
+- Keep learning emerging AI technologies.
+
+7. RECOMMENDED LEARNING PLATFORMS
+
+- Python: Official Python documentation.
+- Machine Learning: Google Machine Learning Crash Course.
+- Data Science: Kaggle Learn.
+- Deep Learning: PyTorch and TensorFlow documentation.
+- AI and NLP: Hugging Face documentation.
+- Generative AI: Microsoft Learn and relevant official documentation.
+- Programming Practice: LeetCode and HackerRank.
+
+8. IMPORTANT CAREER GUIDANCE
+
+Students should select skills according to their interests and career goals. They do not need to master every AI technology at once.
+
+A strong foundation in Python, Mathematics, Data Structures, Machine Learning and practical project development is important before moving into advanced AI technologies.
+
+Job eligibility, salary and recruitment requirements vary by organization and should be verified from current official recruitment information.
+
+==================================================
+4. CAREER OPPORTUNITIES FOR ECE STUDENTS
+==================================================
+
+Electronics and Communication Engineering students can pursue careers in electronics, communication systems, semiconductor technology, embedded systems, VLSI and software industries.
+
+JOB ROLES:
+
+1. Electronics Engineer.
+2. Embedded Systems Engineer.
+3. VLSI Design Engineer.
+4. Semiconductor Engineer.
+5. PCB Design Engineer.
+6. Hardware Design Engineer.
+7. Telecom Engineer.
+8. Network Engineer.
+9. IoT Developer.
+10. Signal Processing Engineer.
+11. Testing and Validation Engineer.
+12. RF Engineer.
+13. Firmware Developer.
+14. Electronics Testing Engineer.
+
+IMPORTANT TECHNICAL SKILLS:
+
+- Digital Electronics.
+- Analog Electronics.
+- Electronic Circuits.
+- Microprocessors and Microcontrollers.
+- Embedded C.
+- Verilog and VHDL fundamentals.
+- VLSI design fundamentals.
+- PCB design.
+- MATLAB.
+- Communication Systems.
+- Signal Processing.
+- Internet of Things.
+- Python and C programming.
+
+SUGGESTED PROJECTS:
+
+- Smart Home Automation.
+- IoT-Based Monitoring System.
+- Smart Energy Meter.
+- Wireless Communication Project.
+- Digital Notice Board.
+- Automatic Street Light.
+- Microcontroller-Based Security System.
+- Sensor-Based Monitoring System.
+
+==================================================
+5. CAREER OPPORTUNITIES FOR MECHANICAL ENGINEERING
+==================================================
+
+Mechanical Engineering students can pursue careers in manufacturing, automobile industries, design, production, quality control, thermal engineering and automation.
+
+JOB ROLES:
+
+1. Mechanical Design Engineer.
+2. Production Engineer.
+3. Manufacturing Engineer.
+4. Automobile Engineer.
+5. CAD Engineer.
+6. CAM Engineer.
+7. Quality Control Engineer.
+8. Maintenance Engineer.
+9. HVAC Engineer.
+10. Thermal Engineer.
+11. Robotics and Automation Engineer.
+12. Industrial Engineer.
+13. Project Engineer.
+14. Research and Development Engineer.
+
+IMPORTANT TECHNICAL SKILLS:
+
+- Engineering Drawing.
+- Engineering Mechanics.
+- Thermodynamics.
+- Fluid Mechanics.
+- Strength of Materials.
+- Manufacturing Technology.
+- Machine Design.
+- AutoCAD.
+- SolidWorks.
+- CATIA.
+- ANSYS.
+- CNC fundamentals.
+- Quality Control.
+- Production Planning.
+- Robotics and Automation fundamentals.
+
+SUGGESTED PROJECTS:
+
+- Automatic Solar Tracking System.
+- Electric Vehicle Model.
+- Automated Material Handling System.
+- Pneumatic Automation System.
+- Smart Irrigation Mechanism.
+- Hydraulic Lift Model.
+- Mini CNC Machine.
+- Industrial Automation Project.
+
+==================================================
+6. CAREER OPPORTUNITIES FOR CIVIL ENGINEERING
+==================================================
+
+Civil Engineering students can pursue careers in construction, structural design, transportation, surveying, infrastructure development, environmental engineering and project management.
+
+JOB ROLES:
+
+1. Civil Site Engineer.
+2. Structural Engineer.
+3. Planning Engineer.
+4. Construction Engineer.
+5. Quantity Surveyor.
+6. Surveying Engineer.
+7. Geotechnical Engineer.
+8. Transportation Engineer.
+9. Environmental Engineer.
+10. Highway Engineer.
+11. BIM Engineer.
+12. Estimation Engineer.
+13. Quality Control Engineer.
+14. Project Engineer.
+15. Water Resources Engineer.
+
+IMPORTANT TECHNICAL SKILLS:
+
+- Engineering Drawing.
+- Building Materials.
+- Surveying.
+- Structural Analysis.
+- Concrete Technology.
+- Geotechnical Engineering.
+- Transportation Engineering.
+- Environmental Engineering.
+- Estimation and Costing.
+- AutoCAD.
+- STAAD.Pro.
+- ETABS.
+- Revit.
+- Civil 3D.
+- Quantity Surveying.
+- Project Planning.
+
+SUGGESTED PROJECTS:
+
+- Smart Irrigation System.
+- Rainwater Harvesting Model.
+- Sustainable Building Design.
+- Traffic Management Study.
+- Wastewater Treatment Model.
+- Low-Cost Housing Design.
+- Green Building Project.
+- Structural Analysis Project.
+
+==================================================
+7. GOVERNMENT JOB OPPORTUNITIES
+==================================================
+
+Engineering graduates can apply for government recruitment opportunities according to the eligibility conditions in each official notification.
+
+IMPORTANT EXAMINATIONS:
+
+1. GATE:
+   - Graduate Aptitude Test in Engineering.
+   - Used for eligible postgraduate admissions.
+   - Some Public Sector Undertakings recruit through GATE scores.
+   - Eligibility and recruitment requirements vary by organization.
+
+2. UPSC:
+   - Civil Services Examination.
+   - Engineering graduates may apply if they satisfy the examination eligibility requirements.
+   - Other UPSC examinations may have separate qualifications.
+
+3. SSC:
+   - SSC CGL.
+   - SSC CHSL.
+   - Other SSC recruitment examinations.
+   - Eligibility depends on the particular post.
+
+4. BANKING:
+   - IBPS PO.
+   - IBPS Clerk.
+   - SBI PO.
+   - SBI Clerk.
+   - Other banking recruitment examinations.
+
+5. STATE GOVERNMENT:
+   - TSPSC recruitment.
+   - APPSC recruitment.
+   - State-level technical and non-technical posts.
+   - Eligibility depends on the recruitment notification.
+
+6. DEFENCE AND OTHER TECHNICAL RECRUITMENT:
+   - Technical officer recruitment.
+   - Defence-related engineering opportunities.
+   - Other eligible central government technical posts.
+
+IMPORTANT:
+The Career Agent must not claim that every examination is open to every student. It must explain the required degree, age limit, nationality, subject requirements and other conditions based on the relevant official notification.
+
+==================================================
+8. HIGHER EDUCATION OPPORTUNITIES
+==================================================
+
+Students who want to continue their education can select postgraduate and research programs.
+
+AVAILABLE OPTIONS:
+
+1. M.Tech:
+   - Computer Science and Engineering.
+   - Artificial Intelligence and Machine Learning.
+   - Data Science.
+   - Cybersecurity.
+   - VLSI Design.
+   - Embedded Systems.
+   - Structural Engineering.
+   - Thermal Engineering.
+   - Manufacturing Engineering.
+   - Other engineering specializations.
+
+2. MS:
+   - MS in Computer Science.
+   - MS in Artificial Intelligence.
+   - MS in Data Science.
+   - MS in Electronics.
+   - MS in Mechanical Engineering.
+   - MS in Civil Engineering.
+   - Other relevant specializations.
+
+3. MBA:
+   - MBA in Finance.
+   - MBA in Marketing.
+   - MBA in Human Resources.
+   - MBA in Business Analytics.
+   - MBA in Operations Management.
+   - MBA in Information Systems.
+
+4. RESEARCH:
+   - Research Assistant.
+   - Ph.D.
+   - Research and Development.
+   - Academic and teaching careers.
+
+Students should check entrance examinations, admission requirements, fees and eligibility before applying.
+
+==================================================
+9. INTERNSHIP OPPORTUNITIES
+==================================================
+
+An internship provides practical experience in a company, organization, research institution or technical project.
+
+BENEFITS:
+
+1. Practical industry experience.
+2. Technical skill development.
+3. Real-world project experience.
+4. Professional networking.
+5. Resume improvement.
+6. Better understanding of industry requirements.
+7. Opportunity to understand workplace culture.
+
+INTERNSHIP SOURCES:
+
+- Company career pages.
+- AICTE internship portal.
+- National Internship Portal, where available.
+- Government internship announcements.
+- Research institutions.
+- College placement and training departments.
+- Professional networking platforms.
+- Verified internship platforms.
+
+INTERNSHIP PREPARATION:
+
+1. Prepare a simple resume.
+2. Create a GitHub or project portfolio when relevant.
+3. Learn required technical skills.
+4. Prepare basic interview questions.
+5. Apply through legitimate sources.
+6. Verify the organization before sharing personal information or paying fees.
+
+==================================================
+10. PLACEMENT PREPARATION
+==================================================
+
+Students should prepare for campus placements and off-campus recruitment through technical and non-technical practice.
+
+A. APTITUDE PREPARATION:
+
+- Number System.
+- Percentages.
+- Profit and Loss.
+- Simple and Compound Interest.
+- Time and Work.
+- Pipes and Cisterns.
+- Time, Speed and Distance.
+- Trains.
+- Ratios and Proportions.
+- Mixtures and Alligations.
+- Probability.
+- Permutations and Combinations.
+- Logical Reasoning.
+- Blood Relations.
+- Directions.
+- Coding and Decoding.
+- Number Series.
+- Verbal Ability.
+
+B. TECHNICAL PREPARATION:
+
+- Programming Fundamentals.
+- Data Structures and Algorithms.
+- Object-Oriented Programming.
+- Database Management Systems.
+- Operating Systems.
+- Computer Networks.
+- Software Engineering.
+- Branch-specific core subjects.
+- Projects and practical knowledge.
+
+C. COMMUNICATION PREPARATION:
+
+- English communication.
+- Self-introduction.
+- Group Discussion.
+- Presentation Skills.
+- Professional Email Writing.
+- Confidence and Interview Etiquette.
+
+D. PLACEMENT ROUNDS:
+
+1. Online Assessment.
+2. Aptitude Test.
+3. Coding Test, when applicable.
+4. Technical Interview.
+5. Managerial Interview, when applicable.
+6. HR Interview.
+
+==================================================
+11. RESUME PREPARATION
+==================================================
+
+A resume is a short professional document that presents a student's education, skills, projects, experience and achievements.
+
+IMPORTANT RESUME SECTIONS:
+
+1. Name and Contact Information.
+2. Career Objective or Professional Summary.
+3. Educational Qualifications.
+4. Technical Skills.
+5. Projects.
+6. Internship Experience.
+7. Certifications.
+8. Achievements.
+9. Workshops and Training.
+10. Relevant Links such as LinkedIn and GitHub.
+
+RESUME TIPS:
+
+- Keep the resume clear and professional.
+- Use accurate information.
+- Highlight relevant technical skills.
+- Explain projects using problem, technology and result.
+- Avoid false experience.
+- Use action-oriented descriptions.
+- Customize the resume for the job role.
+- Check spelling and formatting.
+- Include working portfolio links.
+
+==================================================
+12. INTERVIEW PREPARATION
+==================================================
+
+Students should prepare for technical and HR interviews.
+
+COMMON HR QUESTIONS:
+
+1. Tell me about yourself.
+2. What are your strengths?
+3. What are your weaknesses?
+4. Why should we hire you?
+5. Why do you want to join our company?
+6. Explain your final-year project.
+7. What are your career goals?
+8. Where do you see yourself in five years?
+9. Are you comfortable working in a team?
+10. Do you have any questions for us?
+
+TECHNICAL INTERVIEW PREPARATION:
+
+CSE AND AIML:
+- Programming.
+- Data Structures.
+- DBMS.
+- Operating Systems.
+- Computer Networks.
+- Machine Learning for relevant roles.
+- Project explanation.
+
+ECE:
+- Digital Electronics.
+- Analog Electronics.
+- Communication Systems.
+- Microprocessors.
+- Embedded Systems.
+- VLSI fundamentals.
+
+MECHANICAL:
+- Thermodynamics.
+- Manufacturing.
+- Strength of Materials.
+- Machine Design.
+- Fluid Mechanics.
+- Engineering Drawing.
+
+CIVIL:
+- Surveying.
+- Structural Analysis.
+- Concrete Technology.
+- Soil Mechanics.
+- Transportation Engineering.
+- Building Materials.
+
+==================================================
+13. TECHNICAL CERTIFICATIONS AND LEARNING
+==================================================
+
+Certifications can help students demonstrate their knowledge, but practical skills and projects are also important.
+
+USEFUL LEARNING PLATFORMS:
+
+1. NPTEL.
+2. SWAYAM.
+3. Coursera.
+4. edX.
+5. Udemy.
+6. Microsoft Learn.
+7. AWS Skill Builder.
+8. Google learning resources.
+9. Cisco Networking Academy.
+10. GitHub learning resources.
+
+SUGGESTED LEARNING AREAS:
+
+CSE:
+- Python.
+- Java.
+- Full Stack Development.
+- Cloud Computing.
+- Cybersecurity.
+- SQL.
+
+CSE (AI & ML):
+- Python for Data Science.
+- Machine Learning.
+- Deep Learning.
+- Natural Language Processing.
+- Generative AI.
+- Data Analytics.
+
+ECE:
+- Embedded Systems.
+- VLSI.
+- Verilog.
+- IoT.
+- PCB Design.
+- MATLAB.
+
+MECHANICAL:
+- AutoCAD.
+- SolidWorks.
+- CATIA.
+- ANSYS.
+- CNC.
+- Manufacturing and Automation.
+
+CIVIL:
+- AutoCAD.
+- Revit.
+- STAAD.Pro.
+- ETABS.
+- Civil 3D.
+- Project Planning.
+
+==================================================
+14. YEAR-WISE CAREER ROADMAP
+==================================================
+
+FIRST YEAR:
+
+1. Understand engineering fundamentals.
+2. Improve English communication.
+3. Learn basic programming.
+4. Explore different career paths.
+5. Participate in technical activities.
+6. Develop a regular learning habit.
+
+SECOND YEAR:
+
+1. Select an area of interest.
+2. Learn branch-related technical subjects.
+3. Practice programming or core engineering tools.
+4. Build small projects.
+5. Learn Git and GitHub where relevant.
+6. Explore internships and workshops.
+
+THIRD YEAR:
+
+1. Improve technical knowledge.
+2. Practice aptitude and reasoning.
+3. Learn Data Structures and Algorithms for software roles.
+4. Build a strong academic or industry-oriented project.
+5. Apply for internships.
+6. Prepare a resume.
+7. Participate in coding or technical competitions where relevant.
+8. Explore GATE and higher education if interested.
+
+FOURTH YEAR:
+
+1. Complete the final-year project.
+2. Prepare for campus placements.
+3. Practice technical and HR interviews.
+4. Apply for internships and jobs.
+5. Prepare for competitive examinations if interested.
+6. Apply for postgraduate admissions where appropriate.
+7. Maintain an updated resume and portfolio.
+
+==================================================
+15. ENTREPRENEURSHIP AND FREELANCING
+==================================================
+
+Students can also create their own businesses or provide independent professional services.
+
+ENTREPRENEURSHIP OPPORTUNITIES:
+
+- Software startup.
+- AI-based product development.
+- Web development agency.
+- Mobile application startup.
+- IoT solutions.
+- Electronics product development.
+- Mechanical design services.
+- Construction consultancy.
+- Engineering solutions and automation.
+
+FREELANCING OPPORTUNITIES:
+
+- Website development.
+- Python development.
+- Graphic and UI design.
+- Data analysis.
+- CAD design.
+- 3D modelling.
+- Technical documentation.
+- Digital services.
+
+Students should develop practical skills, build a portfolio, understand customer requirements and follow applicable legal and business requirements.
+
+==================================================
+16. CAREER GUIDANCE FOR STUDENTS BASED ON THEIR YEAR
+==================================================
+
+If a first-year student asks for career advice:
+Explain fundamentals, programming basics, communication and career exploration.
+
+If a second-year student asks for career advice:
+Recommend branch-related technical skills, mini-projects and specialization choices.
+
+If a third-year student asks for career advice:
+Recommend internships, aptitude preparation, projects, certifications and interview preparation.
+
+If a fourth-year student asks for career advice:
+Focus on placements, resume improvement, interviews, job applications, GATE and higher education options.
+
+==================================================
+17. CAREER AGENT RESPONSE RULES
+==================================================
+
+1. Identify the student's branch and year if provided.
+2. Give branch-relevant career opportunities.
+3. Explain the skills required for each suggested job role.
+4. Provide a practical learning roadmap.
+5. Suggest projects relevant to the student's interests.
+6. Explain private-sector and government opportunities separately.
+7. Explain higher education options when requested.
+8. Give placement preparation advice when requested.
+9. Do not guarantee jobs, salaries, internships or placements.
+10. Do not invent college placement statistics.
+11. Do not claim that a certification guarantees employment.
+12. Do not provide outdated recruitment eligibility as current fact.
+13. For current vacancies, salaries, examinations and deadlines, use verified and recent official information.
+14. Keep academic syllabus explanations in the Course Agent.
+15. Keep official college notices and vacancy announcements in the Notice Agent.
+16. Use simple language that engineering students can understand.
+17. Give step-by-step guidance rather than generic motivational answers.
+18. If important details such as branch or year are missing, ask one relevant follow-up question.
+
+==================================================
+18. SAMPLE STUDENT CAREER QUESTIONS
+==================================================
+
+- What are the career opportunities after B.Tech?
+- What jobs are available for CSE students?
+- What are the career opportunities for AI and ML students?
+- What jobs can ECE students get?
+- What are the core jobs for Mechanical Engineering?
+- What are the career options for Civil Engineering?
+- What skills should I learn in second year?
+- How can I get a software developer job?
+- How should I prepare for campus placements?
+- How can I prepare for GATE?
+- What are the government jobs after B.Tech?
+- What are the higher education options after B.Tech?
+- How can I get an internship?
+- How should I prepare my resume?
+- What are the most important technical interview topics?
+- What projects should I build for placements?
+- How can I improve my communication skills?
+- What certifications are useful for my branch?
+- How can I become a data scientist?
+- How can I become a full stack developer?
+- What are the career options after B.Tech in ECE?
+- How can I start a technology company?
+- Give me a career roadmap for fourth-year students.
+
+# BRANCH-WISE YEAR-WISE CAREER ROADMAPS
+
+==================================================
+CSE CAREER ROADMAP – YEAR-WISE LEARNING PLAN
+==================================================
+
+BRANCH: COMPUTER SCIENCE AND ENGINEERING
+
+FIRST YEAR – PROGRAMMING FUNDAMENTALS
+
+Learning Goals:
+- Learn C programming and Python fundamentals.
+- Understand variables, data types, operators, loops and functions.
+- Practise arrays, strings and basic problem-solving.
+- Develop logical thinking and mathematical skills.
+- Understand basic computer concepts.
+- Improve English communication and presentation skills.
+
+Recommended Activities:
+- Write small programs regularly.
+- Practise beginner-level coding problems.
+- Learn basic Git and GitHub.
+- Participate in technical activities and workshops.
+
+Suggested Projects:
+- Student Marks Calculator.
+- Simple Library Management System.
+- Basic Quiz Application.
+
+SECOND YEAR – CORE COMPUTER SCIENCE
+
+Learning Goals:
+- Learn Data Structures and Algorithms.
+- Understand Object-Oriented Programming.
+- Study Database Management Systems and SQL.
+- Learn Operating Systems fundamentals.
+- Understand Computer Networks.
+- Study Software Engineering concepts.
+
+Recommended Activities:
+- Practise searching and sorting algorithms.
+- Solve programming problems regularly.
+- Build database-driven applications.
+- Learn Git and collaborative development.
+
+Suggested Projects:
+- Student Management System.
+- Online Examination System.
+- Basic Inventory Management System.
+
+THIRD YEAR – DEVELOPMENT AND SPECIALIZATION
+
+Learning Goals:
+- Learn HTML, CSS and JavaScript.
+- Understand frontend and backend development.
+- Learn REST APIs and database integration.
+- Explore Python Flask, Django, React or other frameworks.
+- Select a specialization such as AI, cybersecurity, cloud computing or web development.
+- Practise software testing and application deployment.
+
+Recommended Activities:
+- Build full-stack applications.
+- Participate in internships and technical workshops.
+- Maintain projects on GitHub.
+- Prepare a professional resume.
+- Practise aptitude and technical interview questions.
+
+Suggested Projects:
+- E-Commerce Application.
+- Job Portal.
+- College Support Chatbot.
+- Online Attendance System.
+
+FOURTH YEAR – PROJECTS AND PLACEMENT PREPARATION
+
+Learning Goals:
+- Revise Data Structures and Algorithms.
+- Prepare DBMS, Operating Systems and Computer Networks.
+- Practise coding assessments and technical interviews.
+- Improve aptitude, reasoning and communication.
+- Learn deployment and software project documentation.
+- Explore suitable job opportunities and higher education options.
+
+Recommended Activities:
+- Complete a major final-year project.
+- Prepare project documentation and demonstrations.
+- Participate in mock interviews.
+- Apply for internships and jobs.
+- Attend campus and off-campus recruitment drives.
+- Maintain an updated technical portfolio.
+
+Suggested Projects:
+- AI-Powered College Support System.
+- Full-Stack Management Platform.
+- Secure Online Voting Application.
+- Intelligent Recommendation System.
+
+==================================================
+CSE (AI & ML) CAREER ROADMAP – YEAR-WISE LEARNING PLAN
+==================================================
+
+BRANCH: COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING)
+
+FIRST YEAR – PROGRAMMING AND MATHEMATICAL FOUNDATIONS
+
+Learning Goals:
+- Learn Python programming fundamentals.
+- Understand C programming basics.
+- Develop logical thinking and problem-solving skills.
+- Strengthen mathematics, especially algebra, matrices and basic calculus.
+- Learn basic statistics and probability.
+- Understand basic computer science concepts.
+- Explore introductory Artificial Intelligence concepts.
+
+Recommended Activities:
+- Write Python programs regularly.
+- Practise basic programming problems.
+- Use Jupyter Notebook.
+- Learn basic Git and GitHub.
+- Explore simple datasets.
+
+Suggested Projects:
+- Student Marks Analysis.
+- Basic Calculator Using Python.
+- Simple Data Visualization Application.
+
+SECOND YEAR – DATA SCIENCE AND MACHINE LEARNING
+
+Learning Goals:
+- Learn Data Structures and Algorithms.
+- Understand Object-Oriented Programming.
+- Study DBMS and SQL.
+- Strengthen probability, statistics and linear algebra.
+- Learn NumPy, Pandas and Matplotlib.
+- Understand data cleaning and preprocessing.
+- Study introductory supervised and unsupervised machine learning.
+- Practise Scikit-learn.
+
+Recommended Activities:
+- Analyse real-world datasets.
+- Practise basic machine learning algorithms.
+- Learn model training and evaluation.
+- Participate in data science workshops.
+- Build small Python applications.
+
+Suggested Projects:
+- House Price Prediction.
+- Student Performance Prediction.
+- Spam Email Classification.
+- Movie Recommendation System.
+
+THIRD YEAR – DEEP LEARNING AND AI SPECIALIZATION
+
+Learning Goals:
+- Study Artificial Neural Networks.
+- Understand deep learning fundamentals.
+- Explore TensorFlow or PyTorch.
+- Learn Natural Language Processing fundamentals.
+- Explore Computer Vision and image processing.
+- Understand model evaluation and optimization.
+- Learn Flask or FastAPI for AI application development.
+- Explore embeddings, transformers and introductory Generative AI.
+
+Recommended Activities:
+- Build machine learning and deep learning projects.
+- Participate in hackathons and internships.
+- Explore Hugging Face models.
+- Practise deployment of simple AI applications.
+- Maintain project documentation and GitHub repositories.
+- Start preparing for technical interviews.
+
+Suggested Projects:
+- Sentiment Analysis System.
+- Image Classification Application.
+- Fake News Detection System.
+- AI-Based Recommendation System.
+
+FOURTH YEAR – ADVANCED AI AND CAREER PREPARATION
+
+Learning Goals:
+- Explore Large Language Models and Generative AI.
+- Understand Retrieval-Augmented Generation (RAG).
+- Learn embeddings and vector databases.
+- Explore AI agents and multi-agent systems.
+- Understand responsible AI and model limitations.
+- Practise AI application deployment.
+- Revise programming, DSA and machine learning fundamentals.
+- Prepare for AI-related technical interviews.
+
+Recommended Activities:
+- Complete a major AI or ML project.
+- Develop and deploy an end-to-end application.
+- Participate in internships and research activities.
+- Prepare a technical resume and project portfolio.
+- Apply for relevant jobs and higher education programs.
+- Practise aptitude and technical interviews.
+
+Suggested Projects:
+- College Support Chatbot Using RAG.
+- AI-Based Government Notification Aggregation System.
+- Multi-Agent AI Assistant.
+- Generative AI Question Answering System.
+- Intelligent Document Analysis Application.
+
+==================================================
+ECE CAREER ROADMAP – YEAR-WISE LEARNING PLAN
+==================================================
+
+BRANCH: ELECTRONICS AND COMMUNICATION ENGINEERING
+
+FIRST YEAR – ENGINEERING AND ELECTRONICS FUNDAMENTALS
+
+Learning Goals:
+- Strengthen Mathematics, Physics and basic engineering concepts.
+- Understand basic Electrical and Electronic Engineering.
+- Learn electronic components such as resistors, capacitors, diodes and transistors.
+- Start learning C and Python programming.
+- Understand basic electrical circuits.
+- Develop logical thinking and problem-solving skills.
+- Explore ECE career areas such as Embedded Systems, VLSI, Communication and IoT.
+
+Recommended Activities:
+- Practise basic circuit experiments.
+- Learn introductory circuit simulation.
+- Explore Arduino and basic electronics.
+- Participate in technical workshops.
+- Improve communication and presentation skills.
+
+Suggested Projects:
+- LED Blinking Circuit.
+- Basic Electronic Component Demonstration.
+- Simple Arduino-Based Project.
+- Basic Digital Calculator.
+
+SECOND YEAR – CORE ELECTRONICS AND DIGITAL SYSTEMS
+
+Learning Goals:
+- Study Analog Electronics and Digital Electronics.
+- Understand Electronic Circuits and Network Theory.
+- Learn Signals and Systems.
+- Study Microprocessors and Microcontrollers.
+- Develop C programming and Embedded C fundamentals.
+- Understand basic Communication Systems.
+- Practise circuit simulation using suitable tools.
+- Explore basic MATLAB applications.
+
+Recommended Activities:
+- Build and test basic electronic circuits.
+- Practise digital logic design.
+- Learn microcontroller programming.
+- Use simulation tools for circuit analysis.
+- Participate in electronics workshops.
+
+Suggested Projects:
+- Digital Logic Circuit.
+- Automatic Street Light.
+- Digital Notice Board.
+- Sensor-Based Monitoring System.
+
+THIRD YEAR – SPECIALIZATION AND PRACTICAL DEVELOPMENT
+
+Learning Goals:
+- Study Analog and Digital Communication.
+- Understand Digital Signal Processing.
+- Explore Embedded Systems and IoT.
+- Learn Verilog or VHDL fundamentals.
+- Understand VLSI design and semiconductor basics.
+- Practise PCB design and circuit simulation.
+- Explore RF and wireless communication fundamentals.
+- Select a specialization based on personal interest.
+
+Recommended Activities:
+- Build hardware and software integrated projects.
+- Participate in internships and technical competitions.
+- Practise embedded programming.
+- Explore FPGA and microcontroller platforms.
+- Prepare a technical resume.
+- Practise aptitude and core ECE interview questions.
+
+Suggested Projects:
+- IoT-Based Monitoring System.
+- Smart Energy Meter.
+- Wireless Communication Project.
+- Microcontroller-Based Security System.
+- Basic FPGA-Based Digital Design.
+
+FOURTH YEAR – INDUSTRY PREPARATION AND PLACEMENTS
+
+Learning Goals:
+- Complete a major project in an ECE specialization.
+- Strengthen practical knowledge of the selected career area.
+- Revise Digital Electronics, Analog Electronics and Communication Systems.
+- Prepare Embedded Systems, Microprocessors and VLSI fundamentals.
+- Practise technical and aptitude interviews.
+- Explore core electronics, semiconductor, telecom and software job opportunities.
+- Understand relevant higher education and GATE preparation options.
+
+Recommended Activities:
+- Complete and demonstrate the final-year project.
+- Prepare technical documentation.
+- Apply for relevant internships and entry-level jobs.
+- Participate in mock interviews.
+- Prepare a professional resume and project portfolio.
+- Research recruitment eligibility before applying.
+
+Suggested Projects:
+- Advanced IoT-Based Monitoring System.
+- Smart Home Automation.
+- FPGA-Based Digital System.
+- Embedded-Based Industrial Automation.
+- Wireless Communication Application.
+
+CAREER SPECIALIZATION OPTIONS:
+- Embedded Systems.
+- VLSI Design.
+- Semiconductor Technology.
+- PCB and Hardware Design.
+- Communication Engineering.
+- Signal Processing.
+- IoT Development.
+- Software Development.
+
+==================================================
+MECHANICAL ENGINEERING CAREER ROADMAP – YEAR-WISE LEARNING PLAN
+==================================================
+
+BRANCH: MECHANICAL ENGINEERING
+
+FIRST YEAR – ENGINEERING FUNDAMENTALS
+
+Learning Goals:
+- Strengthen Mathematics, Physics and basic engineering concepts.
+- Understand Engineering Mechanics.
+- Learn Engineering Drawing fundamentals.
+- Explore basic mechanical components and machines.
+- Understand workshop practices and manufacturing basics.
+- Develop problem-solving and technical communication skills.
+- Explore mechanical career areas such as design, production, automobile and manufacturing.
+
+Recommended Activities:
+- Practise engineering drawing.
+- Observe basic workshop operations.
+- Explore introductory CAD tools.
+- Participate in technical workshops.
+- Develop basic computer skills.
+
+Suggested Projects:
+- Simple Mechanical Assembly Model.
+- Basic Lever Mechanism.
+- Miniature Mechanical Working Model.
+
+SECOND YEAR – CORE MECHANICAL ENGINEERING
+
+Learning Goals:
+- Study Thermodynamics.
+- Understand Fluid Mechanics.
+- Learn Strength of Materials.
+- Study Manufacturing Technology.
+- Understand Material Science and Engineering.
+- Explore basic Machine Drawing.
+- Learn introductory CAD modelling.
+- Understand mechanical measurement and testing.
+
+Recommended Activities:
+- Practise engineering drawings.
+- Explore manufacturing processes.
+- Learn introductory AutoCAD.
+- Perform basic mechanical calculations.
+- Participate in laboratory and workshop activities.
+
+Suggested Projects:
+- Hydraulic Lift Model.
+- Simple Gear Mechanism.
+- Pneumatic Demonstration Model.
+- Basic Solar Mechanical Model.
+
+THIRD YEAR – DESIGN AND INDUSTRIAL SPECIALIZATION
+
+Learning Goals:
+- Study Machine Design.
+- Understand Heat Transfer and advanced Fluid Mechanics.
+- Explore CAD and CAM technologies.
+- Learn SolidWorks or CATIA fundamentals.
+- Explore ANSYS and engineering simulation.
+- Understand production planning and quality control.
+- Explore automobile engineering and industrial automation.
+- Select a career specialization.
+
+Recommended Activities:
+- Build and analyse mechanical models.
+- Practise 3D modelling.
+- Participate in industrial visits and internships.
+- Learn basic CNC and automation concepts.
+- Prepare a technical resume.
+- Practise core mechanical interview questions.
+
+Suggested Projects:
+- Electric Vehicle Model.
+- Automated Material Handling System.
+- Mini CNC Machine.
+- Mechanical Design and Simulation Project.
+- Industrial Automation Demonstration.
+
+FOURTH YEAR – INDUSTRY AND PLACEMENT PREPARATION
+
+Learning Goals:
+- Complete a major mechanical engineering project.
+- Strengthen design, manufacturing and analysis skills.
+- Revise Thermodynamics, Fluid Mechanics and Strength of Materials.
+- Prepare Machine Design and Manufacturing topics.
+- Improve CAD, simulation and technical documentation skills.
+- Explore manufacturing, automobile, design, quality and maintenance careers.
+- Prepare for technical interviews and relevant competitive examinations.
+
+Recommended Activities:
+- Complete and demonstrate the final-year project.
+- Prepare project reports and technical presentations.
+- Apply for industry internships and jobs.
+- Participate in mock interviews.
+- Prepare a professional resume and project portfolio.
+- Explore GATE and higher education opportunities if interested.
+
+Suggested Projects:
+- Electric Vehicle Subsystem.
+- Industrial Automation System.
+- Smart Manufacturing Demonstration.
+- Renewable Energy Mechanical System.
+- Advanced Mechanical Design Project.
+
+CAREER SPECIALIZATION OPTIONS:
+- Mechanical Design.
+- Manufacturing Engineering.
+- Automobile Engineering.
+- Thermal Engineering.
+- CAD/CAM.
+- Robotics and Automation.
+- Quality Control.
+- Industrial Engineering.
+
+==================================================
+CIVIL ENGINEERING CAREER ROADMAP – YEAR-WISE LEARNING PLAN
+==================================================
+
+BRANCH: CIVIL ENGINEERING
+
+FIRST YEAR – ENGINEERING AND CONSTRUCTION FUNDAMENTALS
+
+Learning Goals:
+- Strengthen Mathematics, Physics and basic engineering concepts.
+- Understand Engineering Drawing.
+- Explore basic construction materials.
+- Learn introductory Engineering Mechanics.
+- Understand basic surveying concepts.
+- Develop technical drawing and measurement skills.
+- Explore civil engineering career areas such as construction, structural design and infrastructure.
+
+Recommended Activities:
+- Practise engineering drawing.
+- Observe construction activities safely.
+- Learn basic measurement techniques.
+- Explore introductory AutoCAD.
+- Participate in technical workshops.
+- Improve communication and teamwork.
+
+Suggested Projects:
+- Basic Building Layout Drawing.
+- Simple Bridge Model.
+- Rainwater Harvesting Demonstration Model.
+
+SECOND YEAR – CORE CIVIL ENGINEERING
+
+Learning Goals:
+- Study Building Materials and Construction Technology.
+- Understand Strength of Materials.
+- Learn Surveying.
+- Study Fluid Mechanics.
+- Understand Geotechnical Engineering fundamentals.
+- Explore Concrete Technology.
+- Learn introductory structural analysis.
+- Develop technical calculation and drawing skills.
+
+Recommended Activities:
+- Practise surveying measurements.
+- Study construction materials and their properties.
+- Learn basic AutoCAD drafting.
+- Perform simple structural calculations.
+- Participate in laboratory activities and site visits.
+
+Suggested Projects:
+- Concrete Mix Demonstration.
+- Basic Land Surveying Exercise.
+- Rainwater Harvesting Model.
+- Small Structural Model.
+
+THIRD YEAR – STRUCTURAL DESIGN AND SPECIALIZATION
+
+Learning Goals:
+- Study Structural Analysis and Design fundamentals.
+- Understand Transportation Engineering.
+- Explore Environmental Engineering.
+- Study Water Resources Engineering.
+- Learn Estimation and Costing.
+- Explore AutoCAD, STAAD.Pro, ETABS or Revit as relevant.
+- Understand construction planning and project management.
+- Explore BIM and quantity surveying fundamentals.
+
+Recommended Activities:
+- Practise structural analysis problems.
+- Prepare building drawings.
+- Participate in site visits and internships.
+- Explore estimation and quantity calculations.
+- Build a portfolio of technical drawings and projects.
+- Practise core civil engineering interview questions.
+
+Suggested Projects:
+- Sustainable Building Design.
+- Smart Irrigation System.
+- Traffic Management Study.
+- Wastewater Treatment Demonstration.
+- Structural Analysis Model.
+
+FOURTH YEAR – PROJECTS AND INDUSTRY PREPARATION
+
+Learning Goals:
+- Complete a major civil engineering project.
+- Strengthen structural design and construction knowledge.
+- Revise Surveying, Concrete Technology and Geotechnical Engineering.
+- Practise Estimation and Costing.
+- Improve CAD, BIM and project planning skills.
+- Explore construction, structural design, transportation and infrastructure careers.
+- Prepare for GATE and relevant recruitment examinations if interested.
+
+Recommended Activities:
+- Complete and demonstrate the final-year project.
+- Prepare technical reports and drawings.
+- Participate in internships and site-based learning.
+- Practise technical and aptitude interviews.
+- Prepare a professional resume and project portfolio.
+- Research job and higher education eligibility.
+
+Suggested Projects:
+- Sustainable Building Project.
+- Structural Analysis and Design Project.
+- Rainwater Harvesting System.
+- Wastewater Treatment Model.
+- Low-Cost Housing Design.
+
+CAREER SPECIALIZATION OPTIONS:
+- Structural Engineering.
+- Construction Engineering.
+- Geotechnical Engineering.
+- Transportation Engineering.
+- Environmental Engineering.
+- Water Resources Engineering.
+- Quantity Surveying.
+- BIM and Infrastructure Planning.
+
+==================================================
+COMMON ROADMAP GUIDELINES FOR ALL BRANCHES
+==================================================
+
+1. These roadmaps are suggested career-development plans, not official JNTUH semester-wise syllabi.
+2. Students should follow their prescribed university curriculum for academic subjects.
+3. Build strong fundamentals before learning advanced technologies.
+4. Select technical skills according to personal interests and career goals.
+5. Develop practical projects and maintain proper documentation.
+6. Participate in workshops, internships and technical activities.
+7. Practise aptitude, reasoning and communication skills.
+8. Prepare a professional resume and project portfolio.
+9. Verify current job, examination and higher education eligibility from official sources.
+10. No roadmap, project or certification guarantees employment.
+
+
+END OF CAREER GUIDANCE KNOWLEDGE BASE

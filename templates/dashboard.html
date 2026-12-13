@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JNTUHUCEW Support Assistant System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- LEFT SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <div class="brand-icon">🎓</div>
+
+            <div>
+                <h2>JNTUHUCEW Assistant WANAPARTHY</h2>
+                <p>Smart Campus Support</p>
+            </div>
+        </div>
+
+        <!-- NEW CHAT -->
+        <button class="new-chat-btn" onclick="newChat()">
+            <span>＋</span> New Chat
+        </button>
+
+        <!-- CHAT HISTORY -->
+        <div class="history-heading">
+            <span>CHAT HISTORY</span>
+        </div>
+
+        <div class="history-list" id="chatHistoryList">
+
+            {% if history %}
+
+                {% for item in history|reverse %}
+
+                <div class="history-item-wrapper"
+                     data-chat-id="{{ item.id }}">
+
+                    <button class="history-item"
+                            type="button"
+                            onclick="restoreChat(this)"
+                            data-chat-id="{{ item.id }}"
+                            data-question="{{ item.question|e }}"
+                            data-answer="{{ item.answer|e }}">
+
+                        <span class="history-icon">💬</span>
+
+                        <span class="history-title">
+                            {{ item.question }}
+                        </span>
+
+                    </button>
+
+                    <button class="delete-chat-btn"
+                            type="button"
+                            data-chat-id="{{ item.id }}"
+                            title="Delete conversation"
+                            aria-label="Delete conversation">
+                        🗑️
+                    </button>
+
+                </div>
+
+                {% endfor %}
+
+            {% else %}
+
+                <div class="empty-history">
+                    <span>🗂️</span>
+                    <p>Your conversations will appear here.</p>
+                </div>
+
+            {% endif %}
+
+        </div>
+
+        <!-- SIDEBAR BOTTOM -->
+        <div class="sidebar-bottom">
+
+            <div class="profile-card">
+
+                <div class="profile-avatar">
+                    {{ (student_name or 'S')[0]|upper }}
+                </div>
+
+                <div class="profile-details">
+                    <strong>{{ student_name or 'Student' }}</strong>
+                    <small>Student Account</small>
+                </div>
+
+                <a class="logout-icon"
+                   href="{{ url_for('auth.logout') }}"
+                   title="Logout">
+                    ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN WORKSPACE -->
+    <main class="main-workspace">
+
+        <!-- MAIN HEADER -->
+        <header class="top-header">
+
+            <button class="menu-btn"
+                    onclick="toggleSidebar()"
+                    aria-label="Toggle sidebar">
+                ☰
+            </button>
+
+            <div class="header-title">
+                <h1>JNTUHUCEW Support Assistant System</h1>
+            </div>
+
+        </header>
+
+
+        <!-- CHAT WORKSPACE -->
+        <section class="chat-workspace">
+
+            <!-- CHAT PANEL -->
+            <div class="chat-panel">
+
+                <!-- CHAT MESSAGES -->
+                <div class="chat-messages" id="chatMessages">
+
+                    <div class="assistant-message message">
+
+                        <div class="message-avatar">🤖</div>
+
+                        <div class="message-content">
+
+                            <div class="message-name">
+                                JNTUHUCEW Assistant
+                            </div>
+
+                            <div class="message-bubble">
+                                Hello! 👋 Welcome to your JNTUHUCEW College
+                                Support Assistant Wanaparthy.
+                                How can I help you today?
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- TYPING INDICATOR -->
+                    <div class="typing-indicator"
+                         id="typingIndicator"
+                         style="display:none;">
+
+                        <span></span>
+                        <span></span>
+                        <span></span>
+
+                        <small>Assistant is thinking...</small>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE INPUT -->
+                <form class="chat-input-area" id="chatForm">
+
+                    <div class="input-wrapper">
+
+                        <textarea
+                            id="userInput"
+                            placeholder="Message your JNTUHUCEW AI assistant..."
+                            rows="1"
+                            autocomplete="off"
+                            required></textarea>
+
+                        <button type="submit"
+                                id="sendButton"
+                                class="send-button"
+                                aria-label="Send message">
+                            ➤
+                        </button>
+
+                    </div>
+
+                    <p class="input-footer">
+                        AI can make mistakes. Verify important
+                        academic information with official sources.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- SIDEBAR AND CHAT HISTORY FUNCTIONS -->
+<script>
+
+function toggleSidebar() {
+    document.getElementById("sidebar")
+        .classList.toggle("sidebar-open");
+}
+
+
+// START NEW CHAT
+function newChat() {
+
+    const messages = document.getElementById("chatMessages");
+
+    messages.innerHTML = `
+        <div class="assistant-message message">
+
+            <div class="message-avatar">🤖</div>
+
+            <div class="message-content">
+
+                <div class="message-name">
+                    JNTUHUCEW Assistant
+                </div>
+
+                <div class="message-bubble">
+                    Hello! 👋 What would you like to know today?
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="typing-indicator"
+             id="typingIndicator"
+             style="display:none;">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+            <small>Assistant is thinking...</small>
+
+        </div>
+    `;
+
+    delete messages.dataset.chatId;
+
+    document.getElementById("userInput").value = "";
+    document.getElementById("userInput").focus();
+}
+
+
+// RESTORE PREVIOUS CHAT
+function restoreChat(button) {
+
+    const question = button.dataset.question;
+    const answer = button.dataset.answer;
+    const chatId = button.dataset.chatId;
+
+    const messages = document.getElementById("chatMessages");
+
+    messages.innerHTML = "";
+
+    function addMessage(type, text, avatar, name) {
+
+        const wrapper = document.createElement("div");
+        wrapper.className = type + "-message message";
+
+        const icon = document.createElement("div");
+        icon.className = "message-avatar";
+        icon.textContent = avatar;
+
+        const content = document.createElement("div");
+        content.className = "message-content";
+
+        const heading = document.createElement("div");
+        heading.className = "message-name";
+        heading.textContent = name;
+
+        const bubble = document.createElement("div");
+        bubble.className = "message-bubble";
+        bubble.textContent = text;
+
+        content.appendChild(heading);
+        content.appendChild(bubble);
+
+        wrapper.appendChild(icon);
+        wrapper.appendChild(content);
+
+        messages.appendChild(wrapper);
+    }
+
+    addMessage("user", question, "👤", "You");
+
+    addMessage(
+        "assistant",
+        answer,
+        "🤖",
+        "JNTUHUCEW Assistant"
+    );
+
+    messages.dataset.chatId = chatId;
+
+    messages.scrollTop = messages.scrollHeight;
+
+    document.getElementById("userInput").value = "";
+}
+window.restoreChat = restoreChat;
+
+
+// DELETE CHAT BUTTON
+document.addEventListener("click", async function(event) {
+
+    const deleteButton = event.target.closest(".delete-chat-btn");
+
+    if (!deleteButton) {
+        return;
+    }
+
+    event.preventDefault();
+    event.stopPropagation();
+
+    const chatId = deleteButton.dataset.chatId;
+
+    const historyItem = deleteButton.closest(
+        ".history-item-wrapper"
+    );
+
+    if (!chatId || !historyItem) {
+        alert("Chat information is missing.");
+        return;
+    }
+
+    if (!confirm("Are you sure you want to permanently delete this conversation?")) {
+        return;
+    }
+
+    deleteButton.disabled = true;
+
+    try {
+
+        const response = await fetch(
+            `/delete_chat/${encodeURIComponent(chatId)}`,
+            {
+                method: "DELETE",
+                headers: {
+                    "Content-Type": "application/json"
+                }
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(
+                data.error ||
+                data.message ||
+                "Unable to delete conversation."
+            );
+        }
+
+        // Remove history entry after successful deletion.
+        historyItem.remove();
+
+        // Clear chat area if the deleted conversation is open.
+        const messages = document.getElementById("chatMessages");
+
+        if (messages.dataset.chatId === String(chatId)) {
+            newChat();
+        }
+
+        // Show empty history message if no chats remain.
+        const historyList = document.getElementById("chatHistoryList");
+
+        if (!historyList.querySelector(".history-item-wrapper")) {
+
+            historyList.innerHTML = `
+                <div class="empty-history">
+                    <span>🗂️</span>
+                    <p>Your conversations will appear here.</p>
+                </div>
+            `;
+        }
+
+    } catch (error) {
+
+        console.error("Delete chat error:", error);
+
+        deleteButton.disabled = false;
+
+        alert(error.message);
+
+    }
+
+});
+
+</script>
+
+
+
+<!-- MARKDOWN LIBRARIES -->
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+
+<!-- MAIN CHAT JAVASCRIPT -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

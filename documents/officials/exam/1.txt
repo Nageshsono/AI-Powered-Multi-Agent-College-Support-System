@@ -1,0 +1,1007 @@
+
+JNTUH EXAMINATION KNOWLEDGE BASE
+AI-POWERED MULTI-AGENT COLLEGE SUPPORT SYSTEM
+JNTUH COLLEGE OF ENGINEERING WANAPARTHY
+
+==================================================
+1. PURPOSE AND KNOWLEDGE-BASE RULES
+==================================================
+
+This knowledge file supports students studying under
+Jawaharlal Nehru Technological University Hyderabad (JNTUH).
+
+The Exam Notice Agent must help students understand
+examination procedures, notifications, eligibility,
+fees, timetables, results and examination-related problems.
+
+IMPORTANT RULES:
+
+1. Give answers based on verified information in this file.
+2. Never invent examination dates or deadlines.
+3. Never invent examination fees or late fees.
+4. Never assume all batches follow the same regulations.
+5. Distinguish regular, supplementary and advanced
+   supplementary examinations.
+6. Distinguish different regulations such as R22, R18,
+   R16 and R25 wherever applicable.
+7. Explain procedures in simple student-friendly language.
+8. If information is missing, clearly say it is unavailable.
+9. Direct students to the latest official notification.
+10. Explain what a student should do next.
+
+The latest applicable university notification always
+takes priority over historical information in this file.
+
+==================================================
+2. TYPES OF EXAMINATIONS
+==================================================
+
+JNTUH B.Tech students may encounter the following
+types of examinations.
+
+A. Internal / Mid-Term Examinations
+B. Semester-End Regular Examinations
+C. Supplementary Examinations
+D. Advanced Supplementary Examinations
+E. Practical / Laboratory Examinations
+F. Project Viva-Voce
+G. Special / One-Time Chance Examinations
+
+The applicable examination type depends on the student's
+semester, regulation, academic status and university
+notification.
+
+==================================================
+3. INTERNAL / MID-TERM EXAMINATIONS
+==================================================
+
+Internal examinations are conducted during a semester
+to evaluate students before the semester-end examinations.
+
+Students may have multiple mid examinations depending
+on the applicable regulation and academic schedule.
+
+Important information:
+
+1. Internal examinations are conducted by the college.
+2. Students must follow the college examination timetable.
+3. Internal assessment contributes to the subject's
+   overall evaluation according to the applicable regulation.
+4. Students should attend all scheduled internal examinations.
+5. Students should contact the concerned faculty or
+   examination branch if internal marks are missing.
+
+COMMON STUDENT QUESTIONS:
+
+Q: When will mid examinations start?
+
+Answer:
+Mid examination dates depend on the college academic
+calendar and official timetable. Check the latest
+college circular or contact the examination branch.
+
+Q: What should I do if I miss a mid examination?
+
+Answer:
+Immediately contact the concerned subject faculty and
+college examination branch. Explain the reason for
+absence and ask whether any permitted alternative
+assessment is available. Do not assume a retest is guaranteed.
+
+Q: My internal marks are incorrect. What should I do?
+
+Answer:
+Contact the concerned faculty member first. Explain
+which subject and assessment contains the discrepancy.
+If it is not resolved, approach the department or
+college examination branch.
+
+Q: How can I improve my internal marks?
+
+Answer:
+Attend scheduled assessments, complete assignments,
+prepare for upcoming examinations and clarify doubts
+with the concerned faculty.
+
+==================================================
+4. SEMESTER-END REGULAR EXAMINATIONS
+==================================================
+
+Semester-end examinations are conducted after completion
+of the prescribed semester academic activities.
+
+Students must complete the required examination
+registration process.
+
+Before the examination:
+
+1. Check the examination notification.
+2. Confirm your semester and regulation.
+3. Verify eligible subjects.
+4. Pay the applicable examination fee.
+5. Confirm successful registration.
+6. Check the final timetable.
+7. Download the hall ticket.
+8. Verify the examination centre and subject details.
+
+IMPORTANT:
+
+Payment of an examination fee alone does not guarantee
+examination eligibility or hall-ticket issuance.
+
+Students must also satisfy applicable academic and
+university eligibility requirements.
+
+==================================================
+5. EXAMINATION NOTIFICATIONS
+==================================================
+
+JNTUH publishes examination notifications containing
+important information such as:
+
+1. Examination name.
+2. Applicable semester.
+3. Regulation and batch.
+4. Examination registration dates.
+5. Examination fee.
+6. Late-fee schedule.
+7. Examination commencement details.
+8. Registration instructions.
+9. Principal and college responsibilities.
+10. Special instructions.
+
+Students should carefully read the complete notification.
+
+OFFICIAL SOURCE:
+
+JNTUH Examination Portal:
+https://exams1.jntuh.ac.in/
+
+University Examination Directorate:
+https://jntuh.ac.in/evaluation
+
+IMPORTANT RESPONSE RULE:
+
+When a student asks for a notification, do not invent
+a notification number, date or deadline.
+
+If the relevant notification is unavailable, tell the
+student to check the official portal.
+
+==================================================
+6. EXAMINATION TIMETABLES
+==================================================
+
+An examination timetable generally contains:
+
+1. Examination date.
+2. Subject name.
+3. Subject code.
+4. Examination session.
+5. Examination duration.
+6. Semester and regulation.
+
+Students should verify the timetable carefully.
+
+COMMON STUDENT QUESTIONS:
+
+Q: When is my examination?
+
+Answer:
+Please check the latest official timetable for your
+semester, regulation and examination type.
+
+Q: My examination timetable has changed. What should I do?
+
+Answer:
+Use the latest revised timetable issued by JNTUH.
+Do not rely on an older timetable.
+
+Q: Two examinations appear to be scheduled at the same time.
+
+Answer:
+Save a copy of the timetable and immediately contact
+your college examination branch. Request clarification
+and follow the official instructions.
+
+Q: Has my examination been postponed?
+
+Answer:
+A postponement must be confirmed through an official
+university notification. Do not assume that an
+examination is postponed based on unofficial messages.
+
+==================================================
+7. EXAMINATION FEE STRUCTURE
+==================================================
+
+Examination fees may depend on:
+
+1. Regulation.
+2. Semester.
+3. Regular or supplementary status.
+4. Number of subjects.
+5. Examination type.
+6. Applicable notification.
+7. Late registration period.
+
+The latest notification must be checked before
+telling students the amount payable.
+
+HISTORICAL EXAMPLE - NOT A CURRENT FEE SCHEDULE
+
+JNTUH B.Tech I-I R25 regular and certain R22/R18
+supplementary examinations, December 2025 / January 2026:
+
++--------------------------------+----------+
+| Examination category           | Fee      |
++--------------------------------+----------+
+| R25 regular whole examination  | Rs.1500 |
+| Supply - one subject           | Rs.360  |
+| Supply - two subjects           | Rs.460  |
+| Supply - three subjects         | Rs.560  |
+| Supply - four or more subjects  | Rs.760  |
+| R22/R18 supply whole exam       | Rs.760  |
++--------------------------------+----------+
+
+These figures belong to a specific historical notification.
+They must not be presented as the current universal fee.
+
+HISTORICAL EXAMPLE - B.TECH IV-I
+
+JNTUH B.Tech IV-I R22 regular / R18 supplementary,
+December 2025 examination:
+
++--------------------------------+----------+
+| Examination category           | Fee      |
++--------------------------------+----------+
+| Whole examination              | Rs.760  |
+| One supplementary subject      | Rs.360  |
+| Two supplementary subjects     | Rs.460  |
+| Three supplementary subjects   | Rs.560  |
+| Four or more subjects           | Rs.760  |
++--------------------------------+----------+
+
+These are historical notification-specific figures.
+
+RESPONSE RULE:
+
+If the current fee is not available, explain that the
+amount depends on the latest examination notification.
+Never reuse historical fees as current fees.
+
+PROBLEM 8: EXAMINATION FEE DEADLINE MISSED
+
+Suggested guidance:
+
+1. Check the applicable examination notification and registration deadline.
+2. Verify whether an officially announced late-fee period is available.
+3. Confirm your regulation, semester and examination type.
+4. Contact the college examination branch immediately.
+5. Ask whether late registration or another permitted procedure is available.
+6. Do not assume that an extension will be granted.
+7. Never treat historical late-fee amounts or deadlines as current information.
+
+
+20. STUDENT EXAMINATION PREPARATION GUIDANCE
+
+The Exam Notice Agent can also provide general examination preparation guidance.
+
+Before examinations:
+
+1. Check the syllabus.
+2. Review previous question papers.
+3. Identify important topics.
+4. Prepare a realistic study timetable.
+5. Revise class notes.
+6. Practise problem-solving.
+7. Clarify doubts with faculty.
+
+During examinations:
+
+1. Read questions carefully.
+2. Manage time.
+3. Attempt questions according to the examination rules.
+4. Write answers clearly.
+5. Review answers when time permits.
+
+For practical examinations:
+
+1. Understand experiment objectives.
+2. Practise laboratory procedures.
+3. Revise observations and calculations.
+4. Prepare for viva questions.
+5. Complete required records.
+
+The agent must not promise specific questions will appear in an examination.
+
+
+13. PRACTICAL AND LABORATORY EXAMINATIONS
+
+Practical examinations evaluate laboratory skills and the ability to perform prescribed experiments.
+
+Students may be assessed on:
+
+1. Practical performance.
+2. Experiment procedure.
+3. Observations.
+4. Calculations.
+5. Record work.
+6. Viva-voce.
+7. Laboratory safety.
+
+COMMON STUDENT QUESTIONS:
+
+Q: When will practical examinations start?
+
+Answer:
+Follow the college practical examination schedule.
+
+Q: What should I carry?
+
+Answer:
+Follow the instructions issued by the department.
+
+Required items may include a hall ticket, college ID, record book and permitted laboratory materials.
+
+Q: I missed my practical examination. What should I do?
+
+Answer:
+Immediately contact the department and college examination branch. Ask about the applicable procedure.
+
+Do not assume a retest is guaranteed.
+==================================================
+9. HALL TICKETS
+==================================================
+
+
+HALL TICKET DOWNLOAD PROCEDURE
+
+COMMON STUDENT QUESTION:
+
+Q: How can I download my JNTUH hall ticket?
+
+Answer:
+
+Students should follow these steps to obtain their JNTUH examination hall ticket:
+
+1. Check the latest examination notification issued by JNTUH.
+2. Visit the official JNTUH Examination Portal:
+   https://exams1.jntuh.ac.in/
+3. Follow the hall-ticket instructions provided in the applicable examination notification.
+4. Enter the required hall-ticket number or login credentials.
+5. Select the applicable examination and semester, if requested.
+6. Open the available hall ticket.
+7. Verify your name, hall-ticket number, subjects, examination centre and examination details.
+8. Download the hall ticket as a PDF.
+9. Save a copy and take a printout if required.
+
+IMPORTANT:
+
+The availability of hall tickets depends on examination registration, fee payment, academic eligibility and university approval.
+The exact download process may vary according to the examination notification.
+
+HALL TICKET DETAILS TO VERIFY
+
+Students should verify:
+
+1. Student name.
+2. Hall-ticket number.
+3. Photograph.
+4. Examination details.
+5. Subject list.
+6. Examination centre.
+7. Applicable semester.
+
+COMMON STUDENT PROBLEMS:
+
+Problem: Hall ticket is not generated.
+
+Possible action:
+
+1. Confirm that examination registration is complete.
+2. Verify fee-payment status.
+3. Check academic eligibility.
+4. Contact the college examination branch.
+5. Request verification of the registration record.
+
+Problem: Incorrect subject is printed on the hall ticket.
+
+Possible action:
+
+1. Save the hall ticket.
+2. Identify the incorrect subject.
+3. Contact the college examination branch immediately.
+4. Request correction through the official procedure.
+
+Problem: Hall ticket is not downloadable.
+
+Possible action:
+
+1. Check the official examination portal.
+2. Verify the hall-ticket number and login details.
+3. Try again after checking portal availability.
+4. Contact the college examination branch if unresolved.
+
+IMPORTANT:
+
+Fee payment alone does not guarantee hall-ticket issuance.
+Eligibility and registration conditions must also be satisfied.
+
+
+==================================================
+10. EXAMINATION RESULTS
+==================================================
+
+Students can check results through the official JNTUH
+results portal.
+
+Official results portal:
+https://results3.jntuh.ac.in/
+
+Students should verify:
+
+1. Hall-ticket number.
+2. Subject code.
+3. Subject name.
+4. Result status.
+5. Grade or marks.
+6. Credits, wherever applicable.
+
+COMMON RESULT PROBLEMS:
+
+A. Result not available
+
+Check the official result announcement and wait for
+the applicable result publication.
+
+B. Result shows absent incorrectly
+
+Contact the college examination branch and request
+verification of attendance and examination records.
+
+C. Result withheld
+
+Contact the college examination branch and ask for
+the reason and required resolution procedure.
+
+D. Marks appear incorrect
+
+Check the subject details and official result.
+If eligible, review the applicable RC/RV notification.
+
+E. Marks memo not available
+
+Check the result portal and ask the college examination
+branch about the applicable marks-memo process.
+
+==================================================
+11. REVALUATION AND RECOUNTING
+==================================================
+
+Students who are dissatisfied with their examination
+results may be able to apply for revaluation or
+recounting according to the applicable notification.
+
+The applicable notification determines:
+
+1. Eligible examination.
+2. Eligible subjects.
+3. Application period.
+4. Application method.
+5. Applicable fee.
+6. Required documents.
+7. Result publication procedure.
+
+IMPORTANT DIFFERENCE:
+
+RECOUNTING:
+A process concerned with verification and recounting
+of marks according to the university procedure.
+
+REVALUATION:
+A process involving reassessment of the answer script
+according to applicable university rules.
+
+CHALLENGE VALUATION:
+A separate procedure available only when the relevant
+university notification permits it.
+
+COMMON STUDENT QUESTIONS:
+
+Q: How do I apply for revaluation?
+
+Answer:
+Check the latest RC/RV notification, confirm eligibility,
+follow the specified application process and pay the
+applicable fee before the deadline.
+
+Q: What is the revaluation fee?
+
+Answer:
+The amount must be verified from the latest official
+notification. Do not assume that the fee remains the
+same for every semester or regulation.
+
+Q: Can I apply after the deadline?
+
+Answer:
+Follow the notification's deadline. Contact the college
+examination branch if you missed it and ask whether
+any permitted option exists.
+
+Q: What happens if my marks change?
+
+Answer:
+The revised result is handled according to the applicable
+university rules. Check the revised result and contact
+the examination branch if the record is not updated.
+
+==================================================
+12. SUPPLEMENTARY AND BACKLOG EXAMINATIONS
+==================================================
+
+Supplementary examinations provide eligible students
+with an opportunity to clear subjects in which they
+have not passed.
+
+Students should verify:
+
+1. Subject eligibility.
+2. Regulation.
+3. Examination notification.
+4. Subject registration.
+5. Applicable fee.
+6. Last date.
+7. Timetable.
+8. Hall ticket.
+
+COMMON QUESTIONS:
+
+Q: I failed one subject. What should I do?
+
+Answer:
+Check the supplementary examination notification.
+Confirm that the subject is eligible for registration
+and complete the application process within the deadline.
+
+Q: Can I write multiple backlog subjects?
+
+Answer:
+The permitted subjects and registration procedure depend
+on the applicable regulation and notification.
+
+Q: Can I write a backlog subject in another semester?
+
+Answer:
+Check the applicable university examination schedule
+and eligibility conditions.
+
+Q: I have several backlogs. What should I do?
+
+Answer:
+Prepare a list of pending subjects, verify the next
+eligible examination opportunities and plan preparation
+according to the published timetable.
+
+==================================================
+13. PRACTICAL AND LABORATORY EXAMINATIONS
+==================================================
+
+Practical examinations evaluate laboratory skills and
+the ability to perform prescribed experiments.
+
+Students may be assessed on:
+
+1. Practical performance.
+2. Experiment procedure.
+3. Observations.
+4. Calculations.
+5. Record work.
+6. Viva-voce.
+7. Laboratory safety.
+
+COMMON STUDENT QUESTIONS:
+
+Q: When will practical examinations start?
+
+Answer:
+Follow the college practical examination schedule.
+
+Q: What should I carry?
+
+Answer:
+Follow the instructions issued by the department.
+Required items may include a hall ticket, college ID,
+record book and permitted laboratory materials.
+
+Q: I missed my practical examination. What should I do?
+
+Answer:
+Immediately contact the department and college
+examination branch. Ask about the applicable procedure.
+Do not assume a retest is guaranteed.
+
+==================================================
+14. ATTENDANCE, CONDONATION AND DETENTION
+==================================================
+
+Attendance eligibility is governed by the applicable
+JNTUH regulation and university rules.
+
+Students must verify their attendance status with
+their college.
+
+IMPORTANT:
+
+Do not assume that attendance requirements are identical
+for every regulation or admission batch.
+
+COMMON STUDENT QUESTIONS:
+
+Q: My attendance is low. What should I do?
+
+Answer:
+Contact your class coordinator or department immediately.
+Verify your recorded attendance and ask whether you
+qualify for any permitted condonation procedure.
+
+Q: What is condonation?
+
+Answer:
+Condonation is a permitted relaxation of attendance
+shortage under applicable university rules and conditions.
+It is not automatically granted.
+
+Q: What happens if I am detained?
+
+Answer:
+Ask the department and college examination branch
+to confirm your academic status and explain the
+applicable regulation and next steps.
+
+Q: How much is the condonation fee?
+
+Answer:
+The amount depends on the applicable notification.
+Do not use a historical fee as a universal amount.
+
+==================================================
+15. EXAMINATION RULES AND INSTRUCTIONS
+==================================================
+
+Students must follow the examination instructions
+issued by JNTUH and the college.
+
+General preparation:
+
+1. Carry the required hall ticket.
+2. Carry valid college identification if instructed.
+3. Reach the examination centre on time.
+4. Follow seating instructions.
+5. Bring only permitted materials.
+6. Follow invigilator instructions.
+7. Avoid prohibited electronic devices.
+8. Do not engage in malpractice.
+9. Follow the official examination duration.
+10. Submit the answer booklet as instructed.
+
+IMPORTANT:
+
+The latest examination instructions and university
+malpractice rules take priority over general advice.
+
+==================================================
+16. ONE-TIME CHANCE EXAMINATIONS
+==================================================
+
+A one-time chance examination is a special examination
+opportunity announced by the university for specified
+eligible students.
+
+Eligibility may depend on:
+
+1. Admission batch.
+2. Regulation.
+3. Course and branch.
+4. Pending subjects.
+5. University notification.
+6. Specified application period.
+
+COMMON QUESTIONS:
+
+Q: What is a one-time chance examination?
+
+Answer:
+It is a special examination opportunity announced
+under specific university conditions for eligible
+students to clear pending subjects.
+
+Q: Can every student apply?
+
+Answer:
+No. Eligibility is determined by the specific
+university notification.
+
+Q: How do I know whether I am eligible?
+
+Answer:
+Compare your admission batch, regulation and pending
+subjects with the eligibility conditions in the
+official notification.
+
+==================================================
+17. GRACE MARKS AND SUBJECT EXEMPTIONS
+==================================================
+
+Grace marks and subject exemptions are governed by
+specific JNTUH regulations and university proceedings.
+
+Students must not assume that grace marks are
+automatically granted.
+
+The applicable rules determine:
+
+1. Eligibility.
+2. Maximum permitted marks.
+3. Subject conditions.
+4. Required applications.
+5. Approval procedure.
+
+COMMON QUESTION:
+
+Q: Can I get grace marks if I fail by a few marks?
+
+Answer:
+Possibility depends on the applicable university rules.
+Contact the college examination branch and verify
+your eligibility.
+
+==================================================
+18. EXAMINATION POSTPONEMENT AND CANCELLATION
+==================================================
+
+Examinations may be rescheduled or postponed through
+official university notifications.
+
+Students must:
+
+1. Check the official JNTUH portal.
+2. Read the complete revised notification.
+3. Verify affected semester and subjects.
+4. Follow the revised examination timetable.
+5. Avoid relying on unofficial social-media messages.
+
+Official portal:
+https://exams1.jntuh.ac.in/
+
+==================================================
+19. EXAMINATION GRIEVANCES AND REAL STUDENT PROBLEMS
+==================================================
+
+The Exam Notice Agent must help students understand
+how to handle common examination problems.
+
+PROBLEM 1: PAYMENT SUCCESSFUL BUT NOT UPDATED
+
+Suggested guidance:
+
+1. Keep the payment receipt.
+2. Record the transaction reference.
+3. Check the examination registration portal again.
+4. Contact the college examination branch.
+5. Provide payment evidence.
+6. Ask for verification before making another payment.
+
+Do not recommend paying twice without verification.
+
+PROBLEM 2: HALL TICKET NOT GENERATED
+
+Suggested guidance:
+
+1. Check registration status.
+2. Verify fee payment.
+3. Confirm academic eligibility.
+4. Contact the college examination branch.
+5. Ask which requirement is pending.
+
+PROBLEM 3: SUBJECT MISSING FROM REGISTRATION
+
+Suggested guidance:
+
+1. Check the subject against the applicable semester.
+2. Save a screenshot of the registration page.
+3. Contact the examination branch immediately.
+4. Ask whether an official correction procedure exists.
+
+PROBLEM 4: STUDENT MARKED ABSENT INCORRECTLY
+
+Suggested guidance:
+
+1. Keep the hall ticket.
+2. Note the examination date and subject.
+3. Preserve any permitted examination attendance evidence.
+4. Contact the college examination branch.
+5. Request verification of examination attendance records.
+
+PROBLEM 5: RESULT WITHHELD
+
+Suggested guidance:
+
+1. Verify the result status.
+2. Contact the college examination branch.
+3. Ask for the official reason.
+4. Submit required documents through the specified process.
+5. Keep an acknowledgement of the complaint.
+
+PROBLEM 6: WRONG MARKS
+
+Suggested guidance:
+
+1. Verify the subject and result.
+2. Check the applicable RC/RV notification.
+3. Confirm the application deadline.
+4. Apply through the permitted procedure if eligible.
+5. Save the application receipt.
+
+PROBLEM 7: MISSED EXAMINATION
+
+Suggested guidance:
+
+1. Contact the college examination branch.
+2. Explain the reason for absence.
+3. Check the applicable regulation.
+4. Ask about the next eligible examination opportunity.
+5. Do not assume a special examination will be provided.
+
+PROBLEM 8: EXAMINATION FEE DEADLINE MISSED
+
+Suggested guidance:
+
+1. Check the latest examination notification.
+2. Verify whether late-fee registration remains open.
+3. Contact the college examination branch.
+4. Ask whether any permitted registration option exists.
+
+PROBLEM 9: TIMETABLE CONFLICT
+
+Suggested guidance:
+
+1. Save the official timetable.
+2. Identify the conflicting subjects.
+3. Contact the college examination branch immediately.
+4. Request official clarification.
+
+PROBLEM 10: RC/RV RESULT IS PENDING
+
+Suggested guidance:
+
+1. Check the official registration notification.
+2. Verify whether registration must still be completed.
+3. Do not miss the examination registration deadline.
+4. Follow the applicable notification regarding
+   later result changes and refunds.
+
+IMPORTANT:
+
+In some historical JNTUH notifications, students
+awaiting RC/RV results were instructed to register
+within the normal schedule. If the revised result
+showed a pass, the notification provided a procedure
+for refund of applicable fees.
+
+This must not be generalized to every examination.
+Follow the specific notification.
+
+==================================================
+20. STUDENT EXAMINATION PREPARATION GUIDANCE
+==================================================
+
+The Exam Notice Agent can also provide general
+examination preparation guidance.
+
+Before examinations:
+
+1. Check the syllabus.
+2. Review previous question papers.
+3. Identify important topics.
+4. Prepare a realistic study timetable.
+5. Revise class notes.
+6. Practise problem-solving.
+7. Clarify doubts with faculty.
+
+During examinations:
+
+1. Read questions carefully.
+2. Manage time.
+3. Attempt questions according to the examination rules.
+4. Write answers clearly.
+5. Review answers when time permits.
+
+For practical examinations:
+
+1. Understand experiment objectives.
+2. Practise laboratory procedures.
+3. Revise observations and calculations.
+4. Prepare for viva questions.
+5. Complete required records.
+
+The agent must not promise specific questions will
+appear in an examination.
+
+==================================================
+21. OFFICIAL JNTUH RESOURCES
+==================================================
+
+University Examination Portal:
+https://exams1.jntuh.ac.in/
+
+University Examination Directorate:
+https://jntuh.ac.in/evaluation
+
+JNTUH Results Portal:
+https://results3.jntuh.ac.in/
+
+JNTUH Student Services:
+https://jntuh.ac.in/
+
+Students should use the latest official notification
+for examination dates, registration, fees and rules.
+
+==================================================
+22. EXAM NOTICE AGENT RESPONSE RULES
+==================================================
+
+The agent must answer naturally, like a helpful
+college examination advisor.
+
+RESPONSE STYLE:
+
+A. SIMPLE QUESTIONS
+
+Give a direct and short explanation.
+
+B. PROCEDURE QUESTIONS
+
+Use numbered steps.
+
+C. FEE QUESTIONS
+
+Use a table when verified fee information is available.
+
+D. COMPARISON QUESTIONS
+
+Use a comparison table.
+
+E. STUDENT PROBLEMS
+
+Explain:
+1. What may have happened.
+2. What the student should verify.
+3. Whom the student should contact.
+4. What evidence or documents to keep.
+5. What official procedure to follow.
+
+F. NOTIFICATION QUESTIONS
+
+Mention the applicable examination, semester,
+regulation and notification date when available.
+
+G. MISSING INFORMATION
+
+Clearly state that verified information is unavailable.
+Do not guess.
+
+H. HISTORICAL INFORMATION
+
+Always identify the examination session and notification
+date. Never describe historical fees or dates as current.
+
+I. OFFICIAL CONFIRMATION
+
+When dates, fees, deadlines or eligibility may change,
+direct students to the latest official JNTUH notification.
+
+==================================================
+23. END OF EXAMINATION KNOWLEDGE BASE
+==================================================

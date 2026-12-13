@@ -1,0 +1,210 @@
+JNTUH B.TECH COMPUTER SCIENCE AND ENGINEERING (CSE)
+R22 COURSE STRUCTURE AND BRANCH INFORMATION
+
+UNIVERSITY: Jawaharlal Nehru Technological University Hyderabad
+PROGRAMME: Bachelor of Technology
+BRANCH: Computer Science and Engineering
+BRANCH ABBREVIATION: CSE
+REGULATION: R22
+EFFECTIVE ACADEMIC YEAR: 2022-23
+DURATION: 4 YEARS
+TOTAL SEMESTERS: 8
+
+ABOUT COMPUTER SCIENCE AND ENGINEERING (CSE)
+
+Computer Science and Engineering (CSE) is a four-year undergraduate engineering programme offered under the JNTUH R22 regulation. The programme focuses on computer systems, programming, software development, data management, algorithms, networking, artificial intelligence, and emerging technologies.
+
+The course structure is divided into eight semesters, covering theoretical subjects and practical laboratory sessions.
+
+In the first year, students learn engineering fundamentals, mathematics, physics, chemistry, and programming.
+
+In the second year, students are introduced to core computer science subjects such as Data Structures, Java Programming, Operating Systems, Database Management Systems, and Software Engineering.
+
+In the third year, students study advanced subjects such as Design and Analysis of Algorithms, Computer Networks, Machine Learning, and Artificial Intelligence.
+
+In the final year, students study subjects such as Cryptography and Network Security and Compiler Design, along with professional electives, open electives, and project work.
+
+This course structure helps students develop programming knowledge, problem-solving abilities, technical skills, and practical experience in computer science.
+
+I YEAR - SEMESTER I
+
+1. MA101BS - Matrices and Calculus
+2. CH102BS - Engineering Chemistry
+3. CS103ES - Programming for Problem Solving
+4. EE104ES - Basic Electrical Engineering
+5. ME105ES - Computer Aided Engineering Graphics
+6. CS106ES - Elements of Computer Science and Engineering
+7. CH107BS - Engineering Chemistry Laboratory
+8. CS108ES - Programming for Problem Solving Laboratory
+9. EE109ES - Basic Electrical Engineering Laboratory
+10. Induction Program
+
+I YEAR - SEMESTER II
+
+1. MA201BS - Ordinary Differential Equations and Vector Calculus
+2. PH202BS - Applied Physics
+3. ME203ES - Engineering Workshop
+4. EN204HS - English for Skill Enhancement
+5. EC205ES - Electronic Devices and Circuits
+6. CS206ES - Python Programming Laboratory
+7. PH207BS - Applied Physics Laboratory
+8. EN208HS - English Language and Communication Skills Laboratory
+9. CS209ES - IT Workshop
+10. MC210 - Environmental Science
+
+II YEAR - SEMESTER I
+
+1. CS301PC - Digital Electronics
+2. CS302PC - Data Structures
+3. CS303PC - Computer Oriented Statistical Methods
+4. CS304PC - Computer Organization and Architecture
+5. CS305PC - Object Oriented Programming through Java
+6. CS306PC - Data Structures Lab
+7. CS307PC - Object Oriented Programming through Java Lab
+8. CS308PC - Data Visualization - R Programming / Power BI
+9. MC309 - Gender Sensitization Lab
+
+II YEAR - SEMESTER II
+
+1. CS401PC - Discrete Mathematics
+2. SM402MS - Business Economics and Financial Analysis
+3. CS403PC - Operating Systems
+4. CS404PC - Database Management Systems
+5. CS405PC - Software Engineering
+6. CS406PC - Operating Systems Lab
+7. CS407PC - Database Management Systems Lab
+8. CS408PC - Real-time Research Project / Societal Related Project
+9. CS409PC - Node JS / React JS / Django
+10. MC410 - Constitution of India
+
+III YEAR - SEMESTER I
+
+1. CS501PC - Design and Analysis of Algorithms
+2. CS502PC - Computer Networks
+3. CS503PC - DevOps
+4. Professional Elective - I
+5. Professional Elective - II
+6. CS504PC - Computer Networks Lab
+7. CS505PC - DevOps Lab
+8. EN508HS - Advanced English Communication Skills Lab
+9. CS506PC - UI Design - Flutter
+10. MC510 - Intellectual Property Rights
+
+III YEAR - SEMESTER II
+
+1. CS601PC - Machine Learning
+2. CS602PC - Formal Languages and Automata Theory
+3. CS603PC - Artificial Intelligence
+4. Professional Elective - III
+5. Open Elective - I
+6. CS604PC - Machine Learning Lab
+7. CS605PC - Artificial Intelligence Laboratory
+8. Professional Elective - III Lab
+9. CS606PC - Industrial Oriented Mini Project / Internship / Skill Development Course (Big Data - Spark)
+10. MC609 - Environmental Science (Lateral-entry students only)
+
+IV YEAR - SEMESTER I
+
+1. CS701PC - Cryptography and Network Security
+2. CS702PC - Compiler Design
+3. Professional Elective - IV
+4. Professional Elective - V
+5. Open Elective - II
+6. CS703PC - Cryptography and Network Security Lab
+7. CS704PC - Compiler Design Lab
+8. CS705PC - Project Stage - I
+
+IV YEAR - SEMESTER II
+
+1. CS801PC - Organizational Behavior
+2. Professional Elective - VI
+3. Open Elective - III
+4. Project Stage - II including Seminar
+
+PROFESSIONAL ELECTIVE - I
+
+1. CS511PE - Quantum Computing
+2. CS512PE - Advanced Computer Architecture
+3. CS513PE - Data Analytics
+4. CS514PE - Image Processing
+5. CS515PE - Principles of Programming Languages
+
+PROFESSIONAL ELECTIVE - II
+
+1. CS521PE - Computer Graphics
+2. CS522PE - Embedded Systems
+3. CS523PE - Information Retrieval Systems
+4. CS524PE - Distributed Databases
+5. CS525PE - Natural Language Processing
+
+PROFESSIONAL ELECTIVE - III
+
+1. CS631PE - Full Stack Development
+2. CS632PE - Internet of Things
+3. CS633PE - Scripting Languages
+4. CS634PE - Mobile Application Development
+5. CS635PE - Software Testing Methodologies
+
+PROFESSIONAL ELECTIVE - IV
+
+1. CS741PE - Graph Theory
+2. CS742PE - Cyber Security
+3. CS743PE - Soft Computing
+4. CS744PE - Cloud Computing
+5. CS745PE - Ad hoc and Sensor Networks
+
+PROFESSIONAL ELECTIVE - V
+
+1. CS751PE - Advanced Algorithms
+2. CS752PE - Agile Methodology
+3. CS753PE - Robotic Process Automation
+4. CS754PE - Blockchain Technology
+5. CS755PE - Software Process and Project Management
+
+PROFESSIONAL ELECTIVE - VI
+
+1. CS861PE - Computational Complexity
+2. CS862PE - Distributed Systems
+3. CS863PE - Deep Learning
+4. CS864PE - Human Computer Interaction
+5. CS865PE - Cyber Forensics
+
+OPEN ELECTIVE - I
+
+1. CS611OE - Data Structures
+2. CS612OE - Database Management Systems
+
+OPEN ELECTIVE - II
+
+1. CS721OE - Operating Systems
+2. CS722OE - Software Engineering
+
+OPEN ELECTIVE - III
+
+1. CS831OE - Algorithms Design and Analysis
+2. CS832OE - Introduction to Computer Networks
+
+IMPORTANT COURSE STRUCTURE NOTES
+
+1. This file represents JNTUH B.Tech Computer Science and Engineering under the R22 regulation.
+2. This course structure must not be used as the syllabus for CSE (AI & ML), ECE, Mechanical Engineering, or Civil Engineering.
+3. Semester-related questions must be answered using the correct year and semester.
+4. Preserve the course codes and subject names given in this course structure.
+5. Professional Electives and Open Electives must be treated as separate categories.
+6. Do not assume which elective a student has selected.
+7. Do not invent subject codes, credits, or semester details.
+8. If a requested subject is not listed, state that it is not available in this course structure.
+9. Do not invent unit-wise syllabus content based only on a subject title.
+10. Environmental Science in III Year - Semester II is for lateral-entry students only.
+11. Use the detailed syllabus document when answering unit-wise subject questions.
+12. Similar subject names in CSE and CSE (AI & ML) do not prove that the subjects are identical.
+13. Career guidance information must be handled separately from official syllabus information.
+
+SOURCE INFORMATION
+
+Official Document: R22 B.Tech CSE Course Structure and Syllabus
+
+University: Jawaharlal Nehru Technological University Hyderabad
+
+Official PDF:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.CSECourseStructureSyllabus.pdf

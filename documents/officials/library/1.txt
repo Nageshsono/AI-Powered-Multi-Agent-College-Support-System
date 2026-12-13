@@ -1,0 +1,294 @@
+# GENERAL LIBRARY KNOWLEDGE BASE
+## JNTUH COLLEGE OF ENGINEERING WANAPARTHY
+### R22 B.TECH – ALL FIVE BRANCHES
+
+============================================================
+## PURPOSE OF THIS KNOWLEDGE FILE
+============================================================
+
+This file provides book and author information for students of JNTUH College of Engineering Wanaparthy.
+
+The Library Agent uses this knowledge to help students:
+1. Find recommended textbooks.
+2. Find reference books.
+3. Identify book authors.
+4. Learn about authors and scholars.
+5. Search for books based on their branch.
+6. Find books based on subjects.
+7. Understand the difference between textbooks and reference books.
+8. Get information about engineering and computer science literature.
+
+BRANCHES COVERED:
+
+1. Computer Science and Engineering (CSE).
+2. Computer Science and Engineering (AI & ML).
+3. Electronics and Communication Engineering (ECE).
+4. Mechanical Engineering.
+5. Civil Engineering.
+
+IMPORTANT ACCURACY RULES:
+
+1. Use the book and author information provided in this knowledge file.
+2. Never invent book titles, authors, editions, publishers or ISBN numbers.
+3. A syllabus recommendation does not confirm physical availability in the college library.
+4. Do not claim that a book is currently available unless a verified library catalogue confirms it.
+5. Do not confuse textbooks with reference books.
+6. Give branch-specific answers whenever the student mentions a branch.
+7. If exact information is unavailable, clearly communicate that limitation.
+8. Do not claim that every listed book is prescribed for every semester.
+9. Use the applicable JNTUH regulation and syllabus to verify semester-wise recommendations.
+10. Do not invent author biographies or academic qualifications.
+
+============================================================
+## SECTION 1: CSE – COMPUTER SCIENCE AND ENGINEERING
+============================================================
+
+### 1. C PROGRAMMING
+
+BOOK 1:
+Title: The C Programming Language
+Authors: Brian W. Kernighan and Dennis M. Ritchie
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Problem Solving and Program Design in C
+Authors: Jeri R. Hanly and Elliot B. Koffman
+Type: Textbook / Reference Book
+
+BOOK 3:
+Title: C Programming and Data Structures
+Authors: Behrouz A. Forouzan and Richard F. Gilberg
+Type: Textbook / Reference Book
+
+### 2. OPERATING SYSTEMS
+
+BOOK 1:
+Title: Operating System Concepts
+Authors: Abraham Silberschatz, Peter B. Galvin and Greg Gagne
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Modern Operating Systems
+Author: Andrew S. Tanenbaum
+Type: Textbook / Reference Book
+
+### 3. DATABASE MANAGEMENT SYSTEMS
+
+BOOK 1:
+Title: Fundamentals of Database Systems
+Authors: Ramez Elmasri and Shamkant B. Navathe
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Database System Concepts
+Authors: Abraham Silberschatz, Henry F. Korth and S. Sudarshan
+Type: Textbook / Reference Book
+
+### 4. CRYPTOGRAPHY AND NETWORK SECURITY
+
+BOOK 1:
+Title: Cryptography and Network Security: Principles and Practice
+Author: William Stallings
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Cryptography and Network Security
+Author: Atul Kahate
+Type: Textbook / Reference Book
+
+### 5. SOFTWARE ENGINEERING
+
+BOOK 1:
+Title: The Unified Modeling Language User Guide
+Authors: Grady Booch, James Rumbaugh and Ivar Jacobson
+Type: Reference Book
+
+BOOK 2:
+Title: Software Engineering: A Practitioner's Approach
+Author: Roger S. Pressman
+Type: Supplementary Reference Book
+
+============================================================
+## SECTION 2: CSE (AI & ML)
+============================================================
+
+### 1. ENGINEERING MATHEMATICS
+
+BOOK 1:
+Title: Advanced Engineering Mathematics
+Author: Erwin Kreyszig
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Advanced Engineering Mathematics
+Authors: R. K. Jain and S. R. K. Iyengar
+Type: Textbook / Reference Book
+
+### 2. PROBABILITY AND STATISTICS
+
+BOOK 1:
+Title: Probability and Statistics for Engineers and Scientists
+Authors: Ronald E. Walpole, Raymond H. Myers, Sharon L. Myers and Keying Ye
+Type: Textbook / Reference Book
+
+### 3. PYTHON PROGRAMMING
+
+BOOK 1:
+Title: Learning Python
+Author: Mark Lutz
+Type: Reference Book
+
+BOOK 2:
+Title: Think Python
+Author: Allen B. Downey
+Type: Textbook / Supplementary Reference Book
+
+### 4. COMPUTER ORGANIZATION
+
+BOOK 1:
+Title: Computer System Architecture
+Author: M. Morris Mano
+Type: Textbook / Reference Book
+
+### 5. SOFTWARE ENGINEERING AND UML
+
+BOOK 1:
+Title: The Unified Modeling Language User Guide
+Authors: Grady Booch, James Rumbaugh and Ivar Jacobson
+Type: Reference Book
+
+IMPORTANT:
+For dedicated Artificial Intelligence and Machine Learning subjects, verify the exact recommended books from the applicable JNTUH CSE (AI & ML) syllabus.
+
+Do not assume that a general AI or ML book is officially prescribed without syllabus confirmation.
+
+============================================================
+## SECTION 3: ECE – ELECTRONICS AND COMMUNICATION ENGINEERING
+============================================================
+
+### 1. NETWORK ANALYSIS
+
+BOOK 1:
+Title: Network Analysis
+Author: M. E. Van Valkenburg
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Networks, Lines and Fields
+Author: John D. Ryder
+Type: Reference Book
+
+### 2. DIGITAL ELECTRONICS
+
+BOOK 1:
+Title: Digital Fundamentals
+Author: Thomas L. Floyd
+Type: Textbook / Reference Book
+
+### 3. LINEAR INTEGRATED CIRCUITS
+
+BOOK 1:
+Title: Op-Amps and Linear Integrated Circuits
+Author: Ramakant A. Gayakwad
+Type: Textbook / Reference Book
+
+### 4. BASIC ELECTRICAL ENGINEERING
+
+BOOK 1:
+Title: Basic Electrical Engineering
+Authors: D. P. Kothari and I. J. Nagrath
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Basic Electrical Engineering
+Authors: M. S. Naidu and S. Kamakshaiah
+Type: Textbook / Reference Book
+
+============================================================
+## SECTION 4: MECHANICAL ENGINEERING
+============================================================
+
+### 1. ENGINEERING MECHANICS
+
+BOOK 1:
+Title: Vector Mechanics for Engineers: Statics and Dynamics
+Authors: Ferdinand P. Beer and E. Russell Johnston Jr.
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Engineering Mechanics: Statics and Dynamics
+Author: R. C. Hibbeler
+Type: Textbook / Reference Book
+
+BOOK 3:
+Title: Engineering Mechanics
+Author: Basudeb Bhattacharyya
+Type: Reference Book
+
+### 2. RENEWABLE AND NON-CONVENTIONAL ENERGY
+
+BOOK 1:
+Title: Non-Conventional Sources of Energy
+Author: G. D. Rai
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Non-Conventional Energy Resources
+Author: B. H. Khan
+Type: Textbook / Reference Book
+
+BOOK 3:
+Title: Solar Energy: Principles of Thermal Collection and Storage
+Author: S. P. Sukhatme
+Type: Reference Book
+
+============================================================
+## SECTION 5: CIVIL ENGINEERING
+============================================================
+
+### 1. C PROGRAMMING
+
+BOOK 1:
+Title: The C Programming Language
+Authors: Brian W. Kernighan and Dennis M. Ritchie
+Type: Textbook / Reference Book
+
+NOTE:
+Confirm the applicable syllabus before describing this as a prescribed Civil Engineering book.
+
+### 2. HIGHWAY ENGINEERING
+
+BOOK 1:
+Title: Highway Engineering
+Authors: S. K. Khanna, C. E. G. Justo and A. Veeraragavan
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Principles and Practices of Highway Engineering
+Authors: L. R. Kadiyali and N. B. Lal
+Type: Reference Book
+
+### 3. ENGINEERING HYDROLOGY
+
+BOOK 1:
+Title: Engineering Hydrology
+Author: K. Subramanya
+Type: Textbook / Reference Book
+
+### 4. IRRIGATION ENGINEERING
+
+BOOK 1:
+Title: Irrigation Engineering and Hydraulic Structures
+Author: Santosh Kumar Garg
+Type: Textbook / Reference Book
+
+### 5. EARTH
+BOOK 1:
+Title: Earthquake Resistant Design of Structures
+Author: S. K. Duggal
+Type: Textbook / Reference Book
+
+BOOK 2:
+Title: Earthquake Resistant Design of Structures
+Authors: Pankaj Agarwal and Manish Shrikhande
+Type: Textbook / Reference Book

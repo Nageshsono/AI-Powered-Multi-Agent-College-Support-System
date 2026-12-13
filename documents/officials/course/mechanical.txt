@@ -1,0 +1,372 @@
+JNTUH B.TECH MECHANICAL ENGINEERING
+
+R22 COURSE STRUCTURE AND BRANCH INFORMATION
+
+UNIVERSITY: JAWAHARLAL NEHRU TECHNOLOGICAL UNIVERSITY HYDERABAD
+
+PROGRAMME: BACHELOR OF TECHNOLOGY
+
+BRANCH: MECHANICAL ENGINEERING
+
+BRANCH CODE: ME
+
+REGULATION: R22
+
+APPLICABLE FROM: ACADEMIC YEAR 2022-23
+
+DURATION: FOUR YEARS
+
+TOTAL SEMESTERS: EIGHT
+
+
+1. ABOUT MECHANICAL ENGINEERING
+
+Mechanical Engineering is an engineering branch concerned with the design, analysis, manufacturing, operation and maintenance of machines, mechanical systems and thermal systems.
+
+It combines engineering mechanics, materials science, thermodynamics, fluid mechanics, manufacturing technology, machine design and automation.
+
+Mechanical Engineering applies scientific and engineering principles to develop machines, industrial equipment, vehicles, energy systems and manufacturing processes.
+
+
+2. MAJOR AREAS OF MECHANICAL ENGINEERING
+
+1. DESIGN ENGINEERING
+
+Design Engineering deals with designing mechanical components, machines and mechanical systems based on strength, safety, reliability and performance.
+
+2. THERMAL ENGINEERING
+
+Thermal Engineering deals with heat, energy conversion, thermodynamics, engines, turbines, refrigeration and air conditioning.
+
+3. MANUFACTURING ENGINEERING
+
+Manufacturing Engineering deals with production processes such as casting, welding, machining, forming and modern manufacturing methods.
+
+4. AUTOMOBILE ENGINEERING
+
+Automobile Engineering deals with vehicle systems, engines, transmission systems, braking systems and vehicle design.
+
+5. FLUID MECHANICS
+
+Fluid Mechanics deals with the behaviour of liquids and gases at rest and in motion.
+
+6. MACHINE DESIGN
+
+Machine Design deals with the design and analysis of machine components such as gears, shafts, bearings, springs and mechanical joints.
+
+7. MATERIAL SCIENCE
+
+Material Science deals with the properties, structure, selection and applications of engineering materials.
+
+8. CAD/CAM
+
+Computer Aided Design and Computer Aided Manufacturing involve using computer-based tools for product design, modelling, drafting and manufacturing.
+
+9. INDUSTRIAL ENGINEERING
+
+Industrial Engineering deals with production planning, quality control, operations research, productivity and industrial management.
+
+10. ROBOTICS AND AUTOMATION
+
+Robotics and Automation deal with automated machines, industrial robots, control systems and intelligent manufacturing processes.
+
+
+3. I YEAR - SEMESTER I
+
+1. MA101BS - Matrices and Calculus
+
+2. PH102BS - Applied Physics
+
+3. ME103ES - C Programming and Data Structures
+
+4. ME104ES - Engineering Workshop
+
+5. EN105HS - English for Skill Enhancement
+
+6. ME106ES - Elements of Mechanical Engineering
+
+7. PH107BS - Applied Physics Laboratory
+
+8. ME108ES - C Programming and Data Structures Laboratory
+
+9. EN109HS - English Language and Communication Skills Laboratory
+
+10. MC110 - Environmental Science
+
+11. Induction Programme
+
+
+4. I YEAR - SEMESTER II
+
+1. MA201BS - Ordinary Differential Equations and Vector Calculus
+
+2. CH202BS - Engineering Chemistry
+
+3. ME203ES - Computer Aided Engineering Graphics
+
+4. ME204ES - Engineering Mechanics
+
+5. ME205PC - Engineering Materials
+
+6. ME206ES - Python Programming Laboratory
+
+7. CH207BS - Engineering Chemistry Laboratory
+
+8. ME208PC - Fuels & Lubricants Laboratory
+
+
+5. II YEAR - SEMESTER I
+
+1. MA301BS - Probability, Statistics & Complex Variables
+
+2. ME302PC - Mechanics of Solids
+
+3. ME303PC - Metallurgy & Material Science
+
+4. ME304PC - Production Technology
+
+5. ME305PC - Thermodynamics
+
+6. ME306PC - Production Technology Laboratory
+
+7. ME307PC - Material Science & Mechanics of Solids Laboratory
+
+8. ME308PC - Computer Aided Machine Drawing
+
+9. MC309 - Constitution of India
+
+
+6. II YEAR - SEMESTER II
+
+1. ME401PC - Basic Electrical and Electronics Engineering
+
+2. ME402PC - Kinematics of Machinery
+
+3. ME403PC - Fluid Mechanics & Hydraulic Machines
+
+4. ME404PC - IC Engines & Gas Turbines
+
+5. ME405PC - Instrumentation and Control Systems
+
+6. ME406PC - Basic Electrical and Electronics Engineering Laboratory
+
+7. ME407PC - Fluid Mechanics & Hydraulic Machines Laboratory
+
+8. ME408PC - Instrumentation and Control Systems Laboratory
+
+9. ME409PC - Real-time Research Project/ Field-Based Project
+
+10. MC410 - Gender Sensitization Lab
+
+
+7. III YEAR - SEMESTER I
+
+1. ME501PC - Dynamics of Machinery
+
+2. ME502PC - Design of Machine Elements
+
+3. ME503PC - Metrology & Machine Tools
+
+4. SM504MS - Business Economics & Financial Analysis
+
+5. ME505PC - Steam Power & Jet Propulsion
+
+6. ME506PC - CAD/CAM
+
+7. ME507PC - Thermal Engineering Laboratory
+
+8. ME508PC - Metrology & Machine Tools Laboratory
+
+9. ME509PC - Kinematics & Dynamics Laboratory
+
+10. MC510 - Intellectual Property Rights
+
+
+8. III YEAR - SEMESTER II
+
+1. ME601PC - Machine Design
+
+2. ME602PC - Heat Transfer
+
+3. ME603PC - Finite Element Methods
+
+4. Professional Elective - I
+
+5. Open Elective - I
+
+6. ME604PC - Heat Transfer Lab
+
+7. ME605PC - Computer Aided Engineering Laboratory
+
+8. EN608HS - Advanced English Communication Skills Laboratory
+
+9. ME607PC - Industry Oriented Mini Project/ Internship
+
+10. MC609 - Environmental Science (Lateral Entry Students Only)
+
+
+9. IV YEAR - SEMESTER I
+
+1. ME701PC - Industrial Management
+
+2. ME702PC - Refrigeration & Air Conditioning
+
+3. Professional Elective - II
+
+4. Professional Elective - III
+
+5. Professional Elective - IV
+
+6. Open Elective - II
+
+7. ME703PC - Project Stage - I
+
+
+10. IV YEAR - SEMESTER II
+
+1. Professional Elective - V
+
+2. Professional Elective - VI
+
+3. Open Elective - III
+
+4. ME801PC - Project Stage - II including seminar
+
+
+11. PROFESSIONAL ELECTIVES
+
+PROFESSIONAL ELECTIVE - I
+
+1. ME611PE - Unconventional Machining Processes
+
+2. ME612PE - Production Planning & Control
+
+3. ME613PE - Operations Research
+
+4. ME614PE - Microprocessors in Automation
+
+
+PROFESSIONAL ELECTIVE - II
+
+1. ME721PE - Additive Manufacturing
+
+2. ME722PE - Automation in Manufacturing
+
+3. ME723PE - Artificial Intelligence in Mechanical Engineering
+
+4. ME724PE - Mechatronics
+
+
+PROFESSIONAL ELECTIVE - III
+
+1. ME731PE - Power plant Engineering
+
+2. ME732PE - Automobile Engineering
+
+3. ME733PE - Non-Conventional Energy Sources
+
+4. ME734PE - Solar Energy Technology
+
+
+PROFESSIONAL ELECTIVE - IV
+
+1. ME741PE - Re-Engineering
+
+2. ME742PE - Computational Fluid Dynamics
+
+3. ME743PE - Turbo Machinery
+
+4. ME744PE - Fluid Power System
+
+
+PROFESSIONAL ELECTIVE - V
+
+1. ME851PE - Industrial Robotics
+
+2. ME852PE - Mechanical Vibrations
+
+3. ME853PE - Composite Materials
+
+4. ME854PE - Energy Conservation and Management
+
+
+PROFESSIONAL ELECTIVE - VI
+
+1. ME861PE - Industry 4.0
+
+2. ME862PE - Fuzzy Logic and ANN
+
+3. ME863PE - Electric and Hybrid Vehicles
+
+4. ME864PE - Total Quality Management
+
+
+12. OPEN ELECTIVES
+
+OPEN ELECTIVE - I
+
+1. ME611OE - Basic Mechanical Engineering
+
+2. ME612OE - Renewable Energy Sources
+
+
+OPEN ELECTIVE - II
+
+1. ME721OE - Quantitative Analysis for Business Decisions
+
+2. ME722OE - Industrial Engineering & Management
+
+
+OPEN ELECTIVE - III
+
+1. ME831OE - Entrepreneurship Development
+
+2. ME832OE - Elements of Electric and Hybrid Vehicles
+
+
+13. IMPORTANT ELECTIVE RULES
+
+1. Professional Electives and Open Electives are separate categories.
+
+2. The subjects listed under each elective group are choices, not all compulsory subjects.
+
+3. Students select electives according to the applicable university and college regulations.
+
+4. Do not assume which elective a student has selected.
+
+5. Do not assign a fixed course code to a Professional Elective or Open Elective group. Use the code of the selected subject.
+
+6. The official course structure lists the elective groups in the respective semesters.
+
+
+14. IMPORTANT COURSE AGENT ACCURACY RULES
+
+1. This file represents JNTUH B.Tech Mechanical Engineering under the R22 regulation.
+
+2. Use this file for Mechanical Engineering branch information and semester-wise course structure.
+
+3. Do not use this file as the syllabus for CSE, CSE (AI & ML), ECE or Civil Engineering.
+
+4. Answer semester-wise questions using the correct year and semester.
+
+5. Preserve official course codes and subject names.
+
+6. Do not include credits or L-T-P details when answering subject-list questions based on this cleaned file.
+
+7. Do not invent course codes, subjects or semester details.
+
+8. Keep Professional Electives separate from Open Electives.
+
+9. Do not state that every elective option is compulsory.
+
+10. Environmental Science in III Year - Semester II is for lateral-entry students only.
+
+11. MC courses are evaluated as satisfactory or unsatisfactory.
+
+12. Do not invent unit-wise syllabus information from a subject title.
+
+13. For unit-wise subject questions, use the detailed official JNTUH Mechanical Engineering syllabus.
+
+14. Distinguish official curriculum information from general Mechanical Engineering explanations.
+
+15. If a requested subject or detail is unavailable in the knowledge base, clearly state that it is not

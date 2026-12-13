@@ -1,0 +1,445 @@
+
+============================================================
+JNTUH R22 - COMMON SUBJECTS KNOWLEDGE BASE
+BRANCHES: CSE | CSE (AI & ML) | ECE | MECHANICAL | CIVIL
+============================================================
+
+REGULATION: R22
+APPLICABLE FROM: AY 2022-23
+
+PURPOSE:
+Identify exact common subjects and shared academic areas
+across the five engineering branches.
+
+BRANCHES:
+1. Computer Science and Engineering (CSE)
+2. Computer Science and Engineering (AI & ML)
+3. Electronics and Communication Engineering (ECE)
+4. Mechanical Engineering (ME)
+5. Civil Engineering (CE)
+
+L-T-P-C FORMAT:
+L = Lecture
+T = Tutorial
+P = Practical
+C = Credits
+
+============================================================
+1. EXACT COMMON SUBJECTS ACROSS ALL FIVE BRANCHES
+============================================================
+
+The following subjects have the same course code and
+subject title in all five JNTUH R22 branch structures.
+
+1. MA101BS - Matrices and Calculus
+   Year: I Year
+   Semester: I Semester
+   L-T-P-C: 3-1-0-4
+   Credits: 4
+
+2. MA201BS - Ordinary Differential Equations and
+   Vector Calculus
+   Year: I Year
+   Semester: II Semester
+   L-T-P-C: 3-1-0-4
+   Credits: 4
+
+IMPORTANT:
+These are the verified exact common subjects identified
+across the five branch course structures.
+
+Do not add a subject to this exact-common list unless
+its course code and title are verified in all five
+official branch structures.
+
+============================================================
+2. COMMON SUBJECT TITLES WITH DIFFERENT COURSE CODES
+============================================================
+
+Some subject titles appear across multiple branches,
+but their course codes, semester placement or syllabus
+may differ.
+
+Example:
+
+APPLIED PHYSICS:
+- ECE: PH102BS
+- Mechanical: PH102BS
+- Civil: PH102BS
+- CSE (AI & ML): PH102BS
+- CSE: PH202BS
+
+NOTE:
+Applied Physics is a shared subject title, but the CSE
+course code and semester placement differ.
+
+Do not report it as an identical course code across
+all five branches.
+
+Other subjects such as programming, engineering
+graphics, electrical engineering and chemistry must
+also be checked branch by branch before claiming
+that their titles, codes or syllabus are identical.
+
+============================================================
+3. COMMON ACADEMIC SUBJECT AREAS
+============================================================
+
+The following are broad academic areas found across
+multiple engineering branches.
+
+A. MATHEMATICS
+- Matrices and Calculus
+- Differential Equations
+- Vector Calculus
+- Probability and Statistics
+- Numerical Methods
+- Complex Variables
+
+B. PROGRAMMING AND COMPUTING
+- Programming Fundamentals
+- Problem Solving
+- Python Programming
+- Data Structures
+- Computer Applications
+- Computer-Aided Design and Graphics
+
+C. BASIC SCIENCES
+- Applied Physics
+- Engineering Chemistry
+- Environmental Science
+
+D. COMMUNICATION AND PROFESSIONAL SKILLS
+- English Language and Communication
+- Technical Communication
+- Professional Practice
+- Engineering Ethics
+
+E. ENGINEERING FUNDAMENTALS
+- Basic Electrical Engineering
+- Electronic Devices and Circuits
+- Engineering Graphics
+- Engineering Workshop
+- Engineering Mechanics
+
+IMPORTANT:
+This section describes shared academic areas.
+It does not mean every listed subject is compulsory
+in every branch.
+
+============================================================
+4. COMMON SUBJECT AREAS BETWEEN CSE AND CSE (AI & ML)
+============================================================
+
+Shared academic areas include:
+
+- Programming and Problem Solving
+- Data Structures
+- Computer Organization and Architecture
+- Operating Systems
+- Software Engineering
+- Database Systems
+- Discrete Mathematics
+- Artificial Intelligence
+- Computer Networks
+
+BRANCH DIFFERENCE:
+
+CSE:
+Provides a broad computer science curriculum covering
+software development, algorithms, computing systems,
+databases and networks.
+
+CSE (AI & ML):
+Provides computer science foundations with additional
+specialization in artificial intelligence, machine
+learning and data analytics.
+
+IMPORTANT:
+Do not assume that similarly named subjects have
+identical course codes, credits or unit-wise syllabus.
+
+============================================================
+5. COMMON SUBJECT AREAS BETWEEN CSE AND ECE
+============================================================
+
+Shared academic areas include:
+
+- Programming Fundamentals
+- Computer Organization Concepts
+- Digital Systems
+- Computer Networks and Data Communication
+- Engineering Mathematics
+- Probability and Statistics
+- Computer Applications
+
+DIFFERENCE:
+
+CSE emphasizes software, algorithms, operating systems
+and computing applications.
+
+ECE emphasizes electronic circuits, communication
+systems, signals, semiconductor devices and embedded
+systems.
+
+============================================================
+6. COMMON SUBJECT AREAS BETWEEN CSE AND MECHANICAL
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Programming Fundamentals
+- Engineering Graphics
+- Computer-Aided Design Concepts
+- Numerical and Computational Methods
+- Engineering Workshop Fundamentals
+
+DIFFERENCE:
+
+CSE emphasizes programming, software and computing.
+
+Mechanical Engineering emphasizes mechanics,
+thermodynamics, manufacturing and machine design.
+
+============================================================
+7. COMMON SUBJECT AREAS BETWEEN CSE AND CIVIL
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Programming Fundamentals
+- Engineering Graphics
+- Computer-Aided Design Concepts
+- Numerical and Computational Methods
+- Environmental and Engineering Fundamentals
+
+DIFFERENCE:
+
+CSE emphasizes software and computing systems.
+
+Civil Engineering emphasizes structures, surveying,
+construction, soil and infrastructure.
+
+============================================================
+8. COMMON SUBJECT AREAS BETWEEN ECE AND MECHANICAL
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Applied Physics
+- Engineering Mechanics Fundamentals
+- Basic Electrical and Electronics Concepts
+- Programming and Computational Tools
+- Instrumentation and Measurement Concepts
+
+DIFFERENCE:
+
+ECE emphasizes electronics, circuits and communication.
+
+Mechanical Engineering emphasizes machines, thermal
+systems, manufacturing and mechanical design.
+
+============================================================
+9. COMMON SUBJECT AREAS BETWEEN ECE AND CIVIL
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Applied Physics
+- Basic Electrical and Electronics Concepts
+- Programming Fundamentals
+- Engineering Measurements
+- Environmental and Engineering Fundamentals
+
+DIFFERENCE:
+
+ECE emphasizes electronic and communication systems.
+
+Civil Engineering emphasizes construction, structures,
+surveying and infrastructure.
+
+============================================================
+10. COMMON SUBJECT AREAS BETWEEN MECHANICAL AND CIVIL
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Engineering Mechanics
+- Fluid Mechanics Fundamentals
+- Engineering Materials
+- Computer-Aided Engineering Graphics
+- Measurement Concepts
+- Environmental Engineering Fundamentals
+
+DIFFERENCE:
+
+Mechanical Engineering applies mechanics and fluid
+principles to machines, energy systems and manufacturing.
+
+Civil Engineering applies mechanics and fluid principles
+to structures, foundations, hydraulics and infrastructure.
+
+============================================================
+11. COMMON SUBJECT AREAS BETWEEN ECE AND CSE (AI & ML)
+============================================================
+
+Shared academic areas include:
+
+- Programming
+- Computer Organization Concepts
+- Digital Systems
+- Probability and Statistics
+- Computer Networks
+- Artificial Intelligence Concepts
+- Data Processing
+
+DIFFERENCE:
+
+CSE (AI & ML) focuses on intelligent algorithms,
+machine learning and data-driven software.
+
+ECE focuses on electronic devices, communication
+systems, signals and hardware implementation.
+
+============================================================
+12. COMMON SUBJECT AREAS BETWEEN MECHANICAL AND
+    CSE (AI & ML)
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Programming and Computational Methods
+- Numerical Analysis
+- Computer-Aided Design Concepts
+- Data Processing
+
+INTERDISCIPLINARY APPLICATIONS:
+
+- Intelligent Manufacturing
+- Predictive Maintenance
+- Robotics
+- Machine Condition Monitoring
+- Design Optimization
+
+============================================================
+13. COMMON SUBJECT AREAS BETWEEN CIVIL AND
+    CSE (AI & ML)
+============================================================
+
+Shared academic areas include:
+
+- Engineering Mathematics
+- Programming and Computational Methods
+- Numerical Analysis
+- Computer-Aided Design Concepts
+- Data Processing
+
+INTERDISCIPLINARY APPLICATIONS:
+
+- Smart City Systems
+- Traffic Prediction
+- Structural Health Monitoring
+- Construction Data Analysis
+- Geographic Information Systems
+
+============================================================
+14. SUBJECT CLASSIFICATION
+============================================================
+
+EXACT COMMON SUBJECT:
+A subject having the same official course code and
+subject title in all branches being compared.
+
+COMMON SUBJECT TITLE:
+A subject title appearing in multiple branches.
+Its course code, credits or semester may differ.
+
+COMMON SUBJECT AREA:
+A broad academic topic studied by multiple branches.
+The exact course content may differ.
+
+BRANCH-SPECIFIC SUBJECT:
+A subject primarily associated with one branch's
+specialization and curriculum.
+
+PROFESSIONAL ELECTIVE:
+A subject selected from the professional elective
+choices permitted by the curriculum.
+
+OPEN ELECTIVE:
+A subject selected from the open elective choices
+permitted by the curriculum.
+
+============================================================
+15. COURSE AGENT ANSWERING RULES
+============================================================
+
+1. When asked "Which subjects are common in all branches?",
+   list only subjects verified in all five official
+   course structures.
+
+2. When asked "Which subjects are common between CSE
+   and ECE?", identify shared subjects or academic
+   areas specifically for those two branches.
+
+3. Clearly distinguish exact common subjects from
+   similar academic topics.
+
+4. Never assume identical subject names guarantee
+   identical course codes, credits or syllabus units.
+
+5. Mention the relevant year and semester when verified.
+
+6. Use each branch's individual syllabus file to verify
+   subject names, codes and unit-wise topics.
+
+7. Do not mix professional electives with compulsory
+   subjects.
+
+8. Do not treat all first-year subjects as common.
+
+9. If the requested comparison cannot be verified,
+   clearly state that exact common-subject information
+   is unavailable.
+
+10. Use the Branch Comparison knowledge base for
+    broader branch differences.
+
+11. Use the Career Agent for career-related questions.
+
+12. Do not present interdisciplinary applications as
+    compulsory syllabus subjects.
+
+13. Do not invent course codes, L-T-P values or credits.
+
+============================================================
+16. OFFICIAL SYLLABUS SOURCES
+============================================================
+
+CSE:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.CSECourseStructureSyllabus.pdf
+
+CSE (AI & ML):
+https://jntuh.ac.in/uploads/academics/R22B.Tech.CSE%28AIML%29CourseStructureSyllabus2.pdf
+
+ECE:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.ECECourseStructureSyllabus.pdf
+
+MECHANICAL:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.MechanicalEngineeringSyllabus.pdf
+
+CIVIL:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.CivilEngineeringCourseStructureSyllabus.pdf
+
+All comparisons must follow the applicable JNTUH
+regulation and official branch syllabus.
+
+============================================================
+END OF COMMON SUBJECTS KNOWLEDGE BASE
+============================================================

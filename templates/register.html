@@ -1,0 +1,241 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account | JNTUH College Support Assistant</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='auth.css') }}">
+</head>
+
+<body>
+
+<div class="auth-page">
+
+    <section class="auth-brand-panel">
+
+        <div class="brand-logo">🎓</div>
+
+        <div class="brand-content">
+
+            <span class="brand-eyebrow">YOUR SMART CAMPUS COMPANION ✨</span>
+
+            <h1>Start Your<br>Smart Campus Journey</h1>
+
+            <p>
+                Create your account and discover a smarter way
+                to access your college information.
+            </p>
+
+            <div class="feature-list">
+                <div>📚 Get academic assistance</div>
+                <div>📢 Stay updated with college notices</div>
+                <div>🤖 Chat with your AI college assistant</div>
+                <div>🎯 Explore personalized student support</div>
+            </div>
+
+        </div>
+
+        <div class="brand-footer">
+            One platform. Smarter college life.
+        </div>
+
+        <div class="decor-circle circle-one"></div>
+        <div class="decor-circle circle-two"></div>
+
+    </section>
+
+
+    <section class="auth-form-panel">
+
+        <div class="mobile-brand">
+            <span>🎓</span>
+            <strong>JNTUH Assistant</strong>
+        </div>
+
+        <div class="auth-card register-card">
+
+            <div class="form-icon">✨</div>
+
+            <span class="form-eyebrow">JOIN OUR CAMPUS COMMUNITY</span>
+
+            <h2>Create your account</h2>
+
+            <p class="form-description">
+                Just a few details to get started with your AI assistant.
+            </p>
+
+            {% if error %}
+            <div class="error-message">
+                ⚠️ {{ error }}
+            </div>
+            {% endif %}
+
+            <form method="POST"
+                  action="{{ url_for('auth.register') }}">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+
+                    <div class="input-box">
+                        <span>👤</span>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Enter your full name"
+                            value="{{ request.form.get('name', '') }}"
+                            autocomplete="name"
+                            required>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+
+                    <div class="input-box">
+                        <span>✉️</span>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            value="{{ request.form.get('email', '') }}"
+                            autocomplete="email"
+                            required>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="password">Create Password</label>
+
+                    <div class="input-box">
+                        <span>🔒</span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Minimum 6 characters"
+                            minlength="6"
+                            autocomplete="new-password"
+                            required>
+
+                        <button type="button"
+                                class="password-toggle"
+                                onclick="togglePassword('password', this)">
+                            Show
+                        </button>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label>What are you interested in?</label>
+
+                    <p class="interest-description">
+                        Select at least one area to personalize your experience.
+                    </p>
+
+                    <div class="interest-grid">
+
+                        <label class="interest-option">
+                            <input type="checkbox"
+                                   name="interest"
+                                   value="Courses"
+                                   {% if 'Courses' in request.form.getlist('interest') %}checked{% endif %}>
+                            <span>📚 Courses</span>
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox"
+                                   name="interest"
+                                   value="Exams"
+                                   {% if 'Exams' in request.form.getlist('interest') %}checked{% endif %}>
+                            <span>📝 Exams</span>
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox"
+                                   name="interest"
+                                   value="Notices"
+                                   {% if 'Notices' in request.form.getlist('interest') %}checked{% endif %}>
+                            <span>🔔 Notices</span>
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox"
+                                   name="interest"
+                                   value="Placements"
+                                   {% if 'Placements' in request.form.getlist('interest') %}checked{% endif %}>
+                            <span>💼 Placements</span>
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox"
+                                   name="interest"
+                                   value="Library"
+                                   {% if 'Library' in request.form.getlist('interest') %}checked{% endif %}>
+                            <span>📖 Library</span>
+                        </label>
+
+                        <label class="interest-option">
+                            <input type="checkbox"
+                                   name="interest"
+                                   value="General"
+                                   {% if 'General' in request.form.getlist('interest') %}checked{% endif %}>
+                            <span>🌟 General</span>
+                        </label>
+
+                    </div>
+                </div>
+
+
+                <button type="submit" class="auth-submit">
+                    Create Account <span>→</span>
+                </button>
+
+            </form>
+
+            <div class="auth-divider">
+                <span>ALREADY A MEMBER?</span>
+            </div>
+
+            <p class="switch-auth">
+                Already have an account?
+                <a href="{{ url_for('auth.login') }}">
+                    Sign In
+                </a>
+            </p>
+
+        </div>
+
+        <div class="form-bottom">
+            © JNTUH College Support Assistant
+        </div>
+
+    </section>
+
+</div>
+
+<script>
+function togglePassword(id, button) {
+    const field = document.getElementById(id);
+
+    if (field.type === "password") {
+        field.type = "text";
+        button.textContent = "Hide";
+    } else {
+        field.type = "password";
+        button.textContent = "Show";
+    }
+}
+</script>
+
+</body>
+</html>

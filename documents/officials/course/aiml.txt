@@ -1,0 +1,221 @@
+JNTUH B.TECH COMPUTER SCIENCE AND ENGINEERING (AI & ML)
+R22 COURSE STRUCTURE AND BRANCH INFORMATION
+
+UNIVERSITY: Jawaharlal Nehru Technological University Hyderabad
+PROGRAMME: Bachelor of Technology
+BRANCH: Computer Science and Engineering (Artificial Intelligence and Machine Learning)
+BRANCH ABBREVIATION: CSE (AI & ML)
+REGULATION: R22
+EFFECTIVE ACADEMIC YEAR: 2022-23
+DURATION: 4 YEARS
+TOTAL SEMESTERS: 8
+
+ABOUT COMPUTER SCIENCE AND ENGINEERING (AI & ML)
+
+Computer Science and Engineering (Artificial Intelligence and Machine Learning) is a four-year undergraduate engineering programme offered under the JNTUH R22 regulation. This branch combines core computer science concepts with artificial intelligence, machine learning, data analytics, and intelligent computing technologies.
+
+The programme focuses on developing computer-based systems that can learn from data, identify patterns, make predictions, process information, and solve complex problems.
+
+In the first year, students learn mathematics, physics, chemistry, programming, engineering fundamentals, and computer science basics.
+
+In the second year, students study core computer science subjects such as Data Structures, Software Engineering, Operating Systems, Database Management Systems, Discrete Mathematics, and Introduction to Artificial Intelligence.
+
+In the third year, students focus on specialized subjects such as Machine Learning, Data Analytics, Knowledge Representation and Reasoning, Natural Language Processing, and Computer Networks.
+
+In the final year, students study advanced topics such as Deep Learning and Nature Inspired Computing. They also complete professional electives, open electives, laboratory work, and project work.
+
+The programme helps students develop programming skills, analytical thinking, data-handling abilities, machine learning knowledge, and practical experience in building intelligent applications.
+
+I YEAR - SEMESTER I
+
+1. MA101BS - Matrices and Calculus
+2. PH102BS - Applied Physics
+3. CS103ES - Programming for Problem Solving
+4. ME104ES - Engineering Workshop
+5. EN105HS - English for Skill Enhancement
+6. CS106ES - Elements of Computer Science and Engineering
+7. PH107BS - Applied Physics Laboratory
+8. CS108ES - Programming for Problem Solving Laboratory
+9. EN109HS - English Language and Communication Skills Laboratory
+10. MC110 - Environmental Science
+11. Induction Program
+
+I YEAR - SEMESTER II
+
+1. MA201BS - Ordinary Differential Equations and Vector Calculus
+2. CH202BS - Engineering Chemistry
+3. ME203ES - Computer Aided Engineering Graphics
+4. EE204ES - Basic Electrical Engineering
+5. EC205ES - Electronic Devices and Circuits
+6. CS206ES - Python Programming Laboratory
+7. CH207BS - Engineering Chemistry Laboratory
+8. EE208ES - Basic Electrical Engineering Laboratory
+9. CS209ES - IT Workshop
+
+II YEAR - SEMESTER I
+
+1. CS301PC - Mathematical and Statistical Foundations
+2. CS302PC - Data Structures
+3. CS303PC - Computer Organization and Architecture
+4. CS304PC - Software Engineering
+5. CS305PC - Operating Systems
+6. CS306PC - Introduction to Data Structures Lab
+7. CS307PC - Operating Systems Lab
+8. CS308PC - Software Engineering Lab
+9. CS309PC - Node JS / React JS / Django
+10. MC310 - Constitution of India
+
+II YEAR - SEMESTER II
+
+1. CS401PC - Discrete Mathematics
+2. CS402PC - Automata Theory and Compiler Design
+3. CS403PC - Database Management Systems
+4. CS404PC - Introduction to Artificial Intelligence
+5. CS405PC - Object Oriented Programming through Java
+6. CS406PC - Database Management Systems Lab
+7. CS407PC - Java Programming Lab
+8. CS408PC - Real-time Research Project / Field-Based Research Project
+9. CS409PC - Prolog / Lisp / Pyswip
+10. MC410 - Gender Sensitization Lab
+
+III YEAR - SEMESTER I
+
+1. AM501PC - Design and Analysis of Algorithms
+2. AM502PC - Machine Learning
+3. AM503PC - Computer Networks
+4. SM504MS - Business Economics and Financial Analysis
+5. Professional Elective - I
+6. AM505PC - Machine Learning Lab
+7. AM506PC - Computer Networks Lab
+8. EN508HS - Advanced English Communication Skills Lab
+9. AM507PC - UI Design - Flutter
+10. MC510 - Intellectual Property Rights
+
+III YEAR - SEMESTER II
+
+1. AM601PC - Knowledge Representation and Reasoning
+2. AM602PC - Data Analytics
+3. AM603PC - Natural Language Processing
+4. Professional Elective - II
+5. Open Elective - I
+6. AM604PC - Natural Language Processing Lab
+7. AM605PC - Data Analytics Lab
+8. AM606PC - Industrial Oriented Mini Project / Internship / Skill Development Course (DevOps)
+9. MC609 - Environmental Science (Lateral-entry students only)
+
+IV YEAR - SEMESTER I
+
+1. AM701PC - Deep Learning
+2. AM702PC - Nature Inspired Computing
+3. Professional Elective - III
+4. Professional Elective - IV
+5. Open Elective - II
+6. AM703PC - Professional Practice, Law and Ethics
+7. Professional Elective - III Lab
+8. Project Stage - I
+
+IV YEAR - SEMESTER II
+
+1. Professional Elective - V
+2. Professional Elective - VI
+3. Open Elective - III
+4. AM801PC - Project Stage - II including Seminar
+
+PROFESSIONAL ELECTIVE - I
+
+1. AM511PE - Graph Theory
+2. AM512PE - Introduction to Data Science
+3. AM513PE - Web Programming
+4. AM514PE - Image Processing
+5. AM515PE - Computer Graphics
+
+PROFESSIONAL ELECTIVE - II
+
+1. AM621PE - Software Testing Methodologies
+2. AM622PE - Information Retrieval Systems
+3. AM623PE - Pattern Recognition
+4. AM624PE - Computer Vision and Robotics
+5. AM625PE - Data Warehousing and Business Intelligence
+
+PROFESSIONAL ELECTIVE - III
+
+1. AM731PE - Internet of Things
+2. AM732PE - Data Mining
+3. AM733PE - Scripting Languages
+4. AM734PE - Mobile Application Development
+5. AM735PE - Cloud Computing
+
+PROFESSIONAL ELECTIVE - IV
+
+1. AM741PE - Quantum Computing
+2. AM742PE - Expert Systems
+3. AM743PE - Semantic Web
+4. AM744PE - Game Theory
+5. AM745PE - Mobile Computing
+
+PROFESSIONAL ELECTIVE - V
+
+1. AM851PE - Social Network Analysis
+2. AM852PE - Federated Machine Learning
+3. AM853PE - Augmented Reality and Virtual Reality
+4. AM854PE - Web Security
+5. AM855PE - Ad-hoc and Sensor Networks
+
+PROFESSIONAL ELECTIVE - VI
+
+1. AM861PE - Speech and Video Processing
+2. AM862PE - Robotic Process Automation
+3. AM863PE - Randomized Algorithms
+4. AM864PE - Cognitive Computing
+5. AM865PE - Conversational AI
+
+OPEN ELECTIVE - I
+
+1. AM611OE - Fundamentals of AI
+2. AM612OE - Machine Learning Basics
+
+OPEN ELECTIVE - II
+
+1. AM721OE - Introduction to Natural Language Processing
+2. AM722OE - AI Applications
+
+OPEN ELECTIVE - III
+
+1. AM831OE - Chatbots
+2. AM832OE - Evolutionary Computing
+
+IMPORTANT COURSE STRUCTURE NOTES
+
+1. This file represents JNTUH B.Tech Computer Science and Engineering (AI & ML) under the R22 regulation.
+2. Do not use this file as the syllabus for CSE, ECE, Mechanical Engineering, or Civil Engineering.
+3. Answer semester-wise questions using the correct year and semester.
+4. Preserve the course codes and subject names given in this course structure.
+5. Keep Professional Electives separate from Open Electives.
+6. The subjects listed under each elective group are choices. Do not claim that every elective option is compulsory.
+7. Do not assume which elective a student has selected.
+8. Professional Elective - III and Professional Elective - III Lab must correspond to each other.
+9. Environmental Science in III Year - Semester II is for lateral-entry students only.
+10. MC courses are evaluated as satisfactory or unsatisfactory.
+11. Do not invent subject codes, subjects, credits, or semester details.
+12. If a requested subject is not listed, state that it is not available in this course structure.
+13. Do not invent unit-wise syllabus content based only on a subject title.
+14. Use the detailed official syllabus document when answering unit-wise subject questions.
+15. Similar subject names in CSE and CSE (AI & ML) do not prove that the subjects are identical.
+16. Keep official syllabus information separate from general career guidance.
+
+SOURCE INFORMATION
+
+DOCUMENT:
+R22 B.Tech CSE (AI & ML) Course Structure and Syllabus
+
+UNIVERSITY:
+Jawaharlal Nehru Technological University Hyderabad
+
+REGULATION:
+R22
+
+APPLICABLE FROM:
+Academic Year 2022-23
+
+OFFICIAL JNTUH PDF:
+https://jntuh.ac.in/uploads/academics/R22B.Tech.CSE%28AIML%29CourseStructureSyllabus2.pdf
